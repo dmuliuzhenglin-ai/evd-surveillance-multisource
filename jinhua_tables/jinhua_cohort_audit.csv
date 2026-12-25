@@ -1,0 +1,13 @@
+definition,n_admissions,n_subjects
+all_admissions,20530,8773
+adult,20311,8639
+adult_neurosurgery,11084,8365
+adult_I60,1391,1293
+adult_I60_not_traumatic,1376,1278
+adult_SAH_name_not_traumatic,1469,1350
+adult_I60_neurosurgery,1274,1238
+adult_I60_aneurysm_tx,931,925
+adult_I60_neurosurg_aneurysm_tx,931,925
+EVD_subgroup_verified_T1or2,146,146
+EVD_subgroup_T1_only,114,114
+old171_bridge,171,171

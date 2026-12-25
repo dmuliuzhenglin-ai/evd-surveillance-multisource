@@ -1,0 +1,7 @@
+source,cohort_n,unknown_n,culture_negative_n,culture_positive_n,positive_specimens,isolate_rows,distinct_organisms,ast_rows,ast_patients,positive_wilson95,caveat
+MIMIC-IV 3.1 (PE timestamped),150,39,97,14,32,129,10,114,11,"(0.0564,0.1506)","Locked v2 revision; culture isolate reference, not clinical ventriculitis."
+MIMIC-IV 3.1 (PE or ICD broad),354,107,213,34,67,255,16,228,29,"(0.0695,0.1312)",Locked v2 revision; broad PE/ICD cohort; culture isolate reference.
+eICU-CRD 2.0 (feasibility),150,148,2,0,NA,NA,NA,NA,NA,"(0.0000,0.0250)","Microbiology table coverage very poor: 2 ever CSF cultured, 0 named isolate, 8 CSF micro rows, 7 infection-code patients; specimen/isolate/AST not reconstructable."
+Jinhua patient-level primary (adult I60 spontaneous SAH),1238,943,283,12,24,25,13,373,12,"(0.0056,0.0169)",Patient-level index hospitalization primary; descriptive only.
+Jinhua EVD verified T1+2,146,94,51,1,1,1,1,7,1,"(0.0012,0.0378)",Structured T1/T2 EVD evidence subgroup; descriptive only.
+Jinhua legacy curated old171,171,101,68,2,2,3,3,41,2,"(0.0032,0.0416)",Legacy curated aSAH/EVD study cohort; only 76/171 have structured T1/T2 EVD evidence.

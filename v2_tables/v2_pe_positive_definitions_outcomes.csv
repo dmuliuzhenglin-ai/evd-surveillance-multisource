@@ -1,0 +1,6 @@
+group,n,deaths,death_pct,death_wilson95,median_hosp_los,iqr_hosp_los,median_icu_los,iqr_icu_los,evd_duration_n,median_evd_duration_days,iqr_evd_duration_days
+positive_defA_repeat_concordant,5,0,0.0,"(-0.0, 0.4345)",36.99,33.03-38.8,33.0,32.11-35.64,0,,
+positive_single_isolate_possible_contamination,9,3,33.3,"(0.1206, 0.6458)",24.51,22.62-35.79,17.91,15.39-24.46,0,,
+positive_defB_repeat_plus_inflammation,5,0,0.0,"(-0.0, 0.4345)",36.99,33.03-38.8,33.0,32.11-35.64,0,,
+positive_defC_exploratory,7,0,0.0,"(0.0, 0.3543)",36.99,28.0-38.72,33.0,27.55-37.13,0,,
+positive_total,14,3,21.4,"(0.0757, 0.4759)",28.92,22.85-38.23,23.73,17.87-34.98,0,,

@@ -1,0 +1,6 @@
+scope,micro_rows_total,csf_rows,csf_culture_pkg_rows,csf_specimens_key1,csf_specimens_key2,positive_specimens,positive_patients,isolate_rows,unique_organisms,repeat_isolate_patients,multi_isolate_specimens,ast_csf_rows,ast_csf_patients,ast_s,ast_i,ast_r
+whole_DB,84763,4426,4404,2231,2228,104,54,113,25,19,9,1684,54,663,99,912
+adult_I60_neurosurg,10739,1397,1394,706,705,24,12,25,13,2,1,373,12,114,24,235
+EVD_verified_T1or2,1631,215,215,110,110,1,1,1,1,0,0,7,1,6,0,1
+EVD_T1_only,1398,204,204,104,104,1,1,1,1,0,0,7,1,6,0,1
+legacy_old171,2570,422,422,211,211,2,2,3,3,0,1,41,2,17,2,22

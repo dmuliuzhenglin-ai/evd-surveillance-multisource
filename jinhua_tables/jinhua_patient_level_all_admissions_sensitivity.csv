@@ -1,0 +1,13 @@
+cohort,unit,group,n,deaths,death_pct,death_wilson95,median_hosp_los_days,iqr_hosp_los_days
+adult_I60_neurosurg,patient_all_admissions_sensitivity,not_cultured_unknown,940,68,7.2,"(0.0575,0.0907)",17.0,12.00-24.00
+adult_I60_neurosurg,patient_all_admissions_sensitivity,csf_culture_negative,286,10,3.5,"(0.0191,0.0632)",21.0,16.00-27.00
+adult_I60_neurosurg,patient_all_admissions_sensitivity,culture_positive,12,1,8.3,"(0.0149,0.3539)",19.5,16.75-34.75
+adult_I60_neurosurg,patient_all_admissions_sensitivity,cohort_total,1238,79,6.4,"(0.0515,0.0788)",18.0,13.00-25.00
+EVD_verified_T1or2,patient_all_admissions_sensitivity,not_cultured_unknown,94,12,12.8,"(0.0746,0.2100)",16.5,8.00-22.75
+EVD_verified_T1or2,patient_all_admissions_sensitivity,csf_culture_negative,51,3,5.9,"(0.0202,0.1592)",20.0,17.00-28.00
+EVD_verified_T1or2,patient_all_admissions_sensitivity,culture_positive,1,0,0.0,"(0.0000,0.7935)",44.0,44.00-44.00
+EVD_verified_T1or2,patient_all_admissions_sensitivity,cohort_total,146,15,10.3,"(0.0633,0.1626)",18.5,14.00-24.00
+legacy_old171,patient_all_admissions_sensitivity,not_cultured_unknown,101,23,22.8,"(0.1568,0.3186)",16.0,5.00-26.00
+legacy_old171,patient_all_admissions_sensitivity,csf_culture_negative,68,5,7.4,"(0.0318,0.1609)",26.5,18.75-33.25
+legacy_old171,patient_all_admissions_sensitivity,culture_positive,2,0,0.0,"(0.0000,0.6576)",44.5,44.25-44.75
+legacy_old171,patient_all_admissions_sensitivity,cohort_total,171,28,16.4,"(0.1158,0.2265)",20.0,10.50-31.00

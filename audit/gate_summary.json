@@ -1,0 +1,105 @@
+{
+  "generated": "2026-12-25",
+  "query_version": "v2.5-closeout-20261225",
+  "model_fit": "NOT FITTED for causal/adjusted inference",
+  "gate_verdict": "NOT_PASSED — adjusted LOS model is non-estimable under current local data",
+  "criteria": [
+    {
+      "criterion": "Cohort/outcome/exposure/covariates pre-specified",
+      "pass": true,
+      "detail": "Exposure = locked isolate culture-positive flag; outcomes = ICU/hospital LOS; candidate covariates enumerated; all pre-specified before fitting.",
+      "blockers": []
+    },
+    {
+      "criterion": "Sample size / events support adjusted model",
+      "pass": false,
+      "detail": "PE positive n=14 (death 3); broad positive n=34. Positive stratum far below the ~10-20 events-per-covariate rule; PE positive death events are sparse.",
+      "blockers": [
+        "PE culture-positive n=14; broad n=34",
+        "positive-stratum death events sparse",
+        "too few positive observations for multivariable adjustment"
+      ]
+    },
+    {
+      "criterion": "Covariate completeness and time ordering",
+      "pass": false,
+      "detail": "Demographics/comorbidity flags present but baseline severity score and SAH grade are absent; vasopressor/intubation/tracheostomy/RRT may occur after sampling and are not clean baseline confounders.",
+      "blockers": [
+        "no APACHE/SAPS/GCS/Hunt-Hess/Fisher",
+        "treatment/resource variables lack reliable pre-exposure anchoring"
+      ]
+    },
+    {
+      "criterion": "Exposure is adjudicated infection",
+      "pass": false,
+      "detail": "Exposure is an imperfect isolate proxy; 22/247 ever-cultured broad are code-culture discordant; no clinical adjudication, symptom/imaging corroboration, or repeat-CSF consensus available.",
+      "blockers": [
+        "isolate reference imperfect",
+        "discordant FP/FN unresolved",
+        "no adjudicated infection endpoint"
+      ]
+    },
+    {
+      "criterion": "Indication / severity confounding controllable",
+      "pass": false,
+      "detail": "Culture sampling frequency, drain duration and antibiotic use are themselves tied to illness severity and surgical indication; the available covariates cannot separate severity from infection effect.",
+      "blockers": [
+        "confounding by indication and severity",
+        "no catheter-days or drain-duration measure",
+        "sampling intensity differential"
+      ]
+    },
+    {
+      "criterion": "Convergence / separation / stable estimates",
+      "pass": false,
+      "detail": "A multivariable model would be underdetermined with n=14 positive; quasi-complete separation on death and unstable LOS coefficients expected. No adjusted coefficient, HR or OR is reported.",
+      "blockers": [
+        "small positive stratum",
+        "death separation risk",
+        "no reliable adjusted estimate"
+      ]
+    },
+    {
+      "criterion": "v2.4 descriptive results preserved",
+      "pass": true,
+      "detail": "Exploratory unadjusted Mann-Whitney and bootstrap median-difference intervals are retained unchanged from v2.4; bootstrap CIs include zero; no adjusted/causal claim added.",
+      "blockers": []
+    }
+  ],
+  "locked_descriptive": {
+    "PE_hospital_LOS": {
+      "positive_n": 14,
+      "negative_n": 97,
+      "positive_median": 28.92,
+      "negative_median": 22.67,
+      "median_diff": 6.25,
+      "mw_p": 0.0471,
+      "bootstrap_ci": [
+        -0.73,
+        16.05
+      ]
+    },
+    "PE_ICU_LOS": {
+      "positive_n": 14,
+      "negative_n": 97,
+      "positive_median": 23.73,
+      "negative_median": 18.91,
+      "median_diff": 4.82,
+      "mw_p": 0.0433,
+      "bootstrap_ci": [
+        -2.46,
+        16.17
+      ]
+    },
+    "death_fisher_p": 1.0,
+    "note": "Unadjusted exploratory only; bootstrap CIs include zero; not adjusted or causal."
+  },
+  "required_data_for_future_model": [
+    "Validated baseline severity score and SAH grade (Hunt-Hess/Fisher) anchored pre-exposure",
+    "Reliable EVD insertion/removal timestamps to compute catheter-days",
+    "Adjudicated infection endpoint with symptom/imaging/CSF repeat consensus",
+    "Larger culture-positive stratum or multi-center pooled sample",
+    "Pre-exposure time-resolved treatment/severity covariates",
+    "Recorded antibiotic indication (empiric/definitive) linked to orders/notes"
+  ]
+}

@@ -1,0 +1,26 @@
+cohort,timeline_category,metric,n,denominator,pct,grade,missing_fields
+MIMIC_broad_354,EVD_removal_catheter_days,subjects with removal itemid 227711,11,354,3.1,不可,removal timestamp absent for 343/354; catheter days cannot be computed
+MIMIC_PE_150,EVD_insertion,PE subjects with insert event,150,150,100.0,可,insert starttime observed for PE subset
+MIMIC_PE_150,EVD_removal_catheter_days,PE subjects with removal event,10,150,6.7,不可,removal timestamp absent for most PE; dwell days not derivable
+MIMIC_roster_172,EVD_insertion,roster subjects with procedure insert event,150,172,87.2,部分,insert event present for PE subset; broad non-PE roster subjects lack EVD procedure record
+MIMIC_roster_172,CSF_specimen_sequence,subjects with >=1 CSF micro record,136,172,79.1,部分,specimen chartdate/charttime present; some records date-only
+MIMIC_roster_172,CSF_specimen_sequence,subjects with >=2 CSF specimens (repeat sequence),108,172,62.8,部分,repeat ordering present for subset; specimen-volume/ordering incomplete
+MIMIC_roster_172,CSF_chemistry_sequence,subjects with >=1 CSF chemistry lab,133,172,77.3,部分,CSF chemistry WBC/glucose/protein/chloride available for subset; thresholds not validated
+MIMIC_roster_172,Imaging_clinical_course_notes,subjects with any discharge/radiology note,142,172,82.6,部分,only discharge + radiology note tables in local notes 2.2; no nursing/ICU progress notes
+MIMIC_roster_172,Imaging_clinical_course_notes,subjects with radiology note,142,172,82.6,部分,radiology narrative available for subset; structured imaging date/grade incomplete
+MIMIC_roster_172,Imaging_clinical_course_notes,subjects with discharge note,138,172,80.2,部分,discharge narrative available for subset
+MIMIC_roster_172,Antibiotic_temporal_relation,subjects with any antibiotic prescription,163,172,94.8,部分,prescription start/stop present; no order-intent field; empiric/definitive not identifiable
+MIMIC_roster_172,Antibiotic_temporal_relation,subjects with window resolvable vs first CSF,163,172,94.8,部分,window unresolved where first CSF time or prescription starttime missing
+MIMIC_broad_354,ICU_LOS_covariate,subjects with ICU LOS,343,354,96.9,可,ICU stay LOS present; not a catheter-day measure
+MIMIC_broad_354,Hospital_LOS_outcome,subjects with hospital LOS / death,354,354,100.0,可,hospital LOS and death present; descriptive only
+MIMIC_broad_354,Baseline_severity_indication,subjects with extracted comorbidity/resource flags,354,354,100.0,部分,no validated baseline severity score (APACHE/SAPS/GCS) or Hunt-Hess/Fisher; vasopressor/intubation may be post-exposure
+Jinhua_roster_157,EVD_insertion,verified EVD subjects (tier1/tier2 code/order evidence),146,157,93.0,部分,no dedicated EVD insertion timestamp; EVD inferred from surgery/order/record keyword tiers
+Jinhua_roster_157,EVD_removal_catheter_days,subjects with removal record,0,157,0.0,不可,no EVD removal record; operation episode and nursing-order spans are not dwell days
+Jinhua_roster_157,CSF_specimen_sequence,subjects with >=1 CSF culture record,63,157,40.1,部分,anchor-relative specimen time only; absolute date not recoverable
+Jinhua_roster_157,CSF_specimen_sequence,subjects with >=2 CSF records,57,157,36.3,部分,repeat sequence partial
+Jinhua_roster_157,CSF_chemistry_sequence,subjects with >=1 CSF chemistry row,113,157,72.0,部分,CSF WBC/glucose/protein/chloride/mononuclear incomplete; thresholds not validated
+Jinhua_roster_157,Imaging_clinical_course_notes,subjects with examination/imaging record,151,157,96.2,部分,free-text CT/CTA findings; no structured imaging date/grade; medical_record complaint/exam retained
+Jinhua_roster_157,Antibiotic_temporal_relation,subjects with antibiotic medication row,132,157,84.1,部分,anchor-relative medication start/end; order intent not identifiable; IT/IV route string-classified
+Jinhua_roster_157,ICU_LOS_covariate,subjects with ICU LOS,0,157,0.0,不可,no ICU LOS field in local Jinhua tables
+Jinhua_roster_157,Hospital_LOS_outcome,subjects with hospital length_stay,157,157,100.0,部分,hospital LOS present; outcome/death partial; no ICU LOS
+Jinhua_roster_157,Baseline_severity_indication,subjects with extracted severity/indication fields,0,157,0.0,不可,"no validated severity score, Hunt-Hess/Fisher, GCS or admission-level illness-severity covariate"

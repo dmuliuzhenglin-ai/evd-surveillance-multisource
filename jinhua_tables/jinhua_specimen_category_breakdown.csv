@@ -1,0 +1,5 @@
+scope,csf_rows,csf_culture_pkg_rows,dedup_specimens,positive_specimens,no_growth_specimens,smear_only_specimens,smear_morphology_rows,no_growth_rows
+whole_DB,4426,4404,2231,104,2123,4,70,4218
+adult_I60_neurosurg,1397,1394,706,24,682,0,15,1354
+EVD_verified_T1or2,215,215,110,1,109,0,1,213
+legacy_old171,422,422,211,2,209,0,3,416

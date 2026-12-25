@@ -1,0 +1,5 @@
+item,note
+device_procedure_table,No dedicated EVD catheter placement/removal record table; operation/surgical_record only carry surgery start/end of the operative episode.
+orders_nursing_routine,"EVD nursing routine orders carry start/end base time, but nursing order span is not catheter dwell and may start before/end after tube presence."
+long_order_duration,Long-order medication/nursing duration must NOT be used as catheter days.
+reconstructable,No reliable per-patient EVD insertion-to-removal interval can be reconstructed from available fields; EVD dwell days reported as not estimable.

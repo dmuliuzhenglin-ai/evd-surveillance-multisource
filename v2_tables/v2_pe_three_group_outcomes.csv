@@ -1,0 +1,5 @@
+group,n,deaths,death_pct,death_wilson95,median_hosp_los,iqr_hosp_los,median_icu_los,iqr_icu_los,evd_duration_n,median_evd_duration_days,iqr_evd_duration_days
+not_cultured_unknown,39,15,38.5,"(0.2489, 0.541)",12.9,7.46-16.76,10.91,7.36-14.45,0,,
+csf_culture_negative,97,21,21.6,"(0.1462, 0.3084)",22.67,15.84-30.7,18.91,13.26-23.63,6,8.25,4.90-13.50
+culture_positive,14,3,21.4,"(0.0757, 0.4759)",28.92,22.85-38.23,23.73,17.87-34.98,0,,
+PE_total,150,39,26.0,"(0.1964, 0.3356)",20.72,13.12-28.87,16.82,11.83-22.93,6,8.25,4.90-13.50

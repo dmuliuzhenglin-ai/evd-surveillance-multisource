@@ -1,0 +1,151 @@
+{
+  "audit": {
+    "main": {
+      "exit_code": 0,
+      "error_count": 0,
+      "status": "passed",
+      "output": "closeout\\manuscript\\validation\\organizer_audit_main_v2_5.txt"
+    },
+    "supplement": {
+      "exit_code": 0,
+      "error_count": 0,
+      "status": "passed",
+      "output": "closeout\\manuscript\\validation\\organizer_audit_supplement_v2_5.txt"
+    },
+    "cover": {
+      "exit_code": 0,
+      "error_count": 0,
+      "status": "passed",
+      "output": "closeout\\manuscript\\validation\\organizer_audit_cover_v2_5.txt"
+    },
+    "packet": {
+      "exit_code": 0,
+      "error_count": 0,
+      "status": "passed",
+      "output": "closeout\\manuscript\\validation\\organizer_audit_packet_v2_5.txt"
+    }
+  },
+  "hashes": {
+    "main": {
+      "path": "closeout\\manuscript\\EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.docx",
+      "sha256": "bad05d997712c534d6bcb511677b42166213c68820f0583b5d1664225f3d9859",
+      "expected_match": true
+    },
+    "supplement": {
+      "path": "closeout\\manuscript\\Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx",
+      "sha256": "dcb6a710dab772eb9ae06b66baf233c11905663bc6df16a23223740569832ba2",
+      "expected_match": true
+    },
+    "cover": {
+      "path": "closeout\\manuscript\\Cover_Letter_ARIC_v2_5_closeout_20261225.docx",
+      "sha256": "8fa4cd1dab9e420e564eccd9d016d3c2e5b9f090fac6406231f3f63706a1485a",
+      "expected_match": true
+    },
+    "packet": {
+      "path": "closeout\\manuscript\\AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.docx",
+      "sha256": "dd3345bc31aa2ca8417f8caedcd91ead86347fbb1dd7b67f27e0f1a59321788d",
+      "expected_match": true
+    },
+    "readiness": {
+      "sha256": "2e73ae2ec371f983b039692fd09c5353e056a7a6068d19731cca9adffc3137ac",
+      "expected_match": true
+    },
+    "dict_xlsx": {
+      "sha256": "eddcac982cee48db3e2b772aa5834dfbe7decd7e38536d3a8d0ee4f5fe4b2e94",
+      "expected_match": true
+    },
+    "dict_csv": {
+      "sha256": "485254c53f35ba0193794ce873357119a9407ea8c5f81877a97e93b67172e83e",
+      "expected_match": true
+    },
+    "zip": {
+      "sha256": "04ac6f9e58f75a13f772316fc03227afc622ff049521502db33ca315fa332747",
+      "expected_match": true
+    }
+  },
+  "zip": {
+    "entries": 131,
+    "testzip": null,
+    "banned_hits": [],
+    "sample_names": [
+      "CHANGELOG_v2_5.md",
+      "FINAL_HUMAN_ACTIONS_v2_5.md",
+      "SOURCE_DATA_AUDIT_v2_5.md",
+      "journal_decision/JOURNAL_MATCH_v2_5.md",
+      "journal_decision/JOURNAL_MATCH_v2_5.xlsx",
+      "journal_decision/journal_sources_v2_5.json",
+      "manuscript/AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.docx",
+      "manuscript/Cover_Letter_ARIC_v2_5_closeout_20261225.docx",
+      "manuscript/EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.docx",
+      "manuscript/Figures/Fig1_ascertainment_cascade.pdf",
+      "manuscript/Figures/Fig1_ascertainment_cascade.png",
+      "manuscript/Figures/Fig2_pathogens.pdf",
+      "manuscript/Figures/Fig2_pathogens.png",
+      "manuscript/Figures/Fig3_ast.pdf",
+      "manuscript/Figures/Fig3_ast.png",
+      "manuscript/Figures/Fig4_literature_flow.pdf",
+      "manuscript/Figures/Fig4_literature_flow.png",
+      "manuscript/README_v2_5.md",
+      "manuscript/SUBMISSION_READINESS_v2_5.xlsx",
+      "manuscript/Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx",
+      "manuscript/VALIDATION_REPORT_v2_5.md",
+      "manuscript/build/build_author_packet_v2_5.py",
+      "manuscript/build/build_coverletter_v2_4.py",
+      "manuscript/build/build_coverletter_v2_5.py",
+      "manuscript/build/build_manuscript_v2_4.py",
+      "manuscript/build/build_manuscript_v2_5.py",
+      "manuscript/build/build_readiness_v2_5.py",
+      "manuscript/build/build_supplement_v2_4.py",
+      "manuscript/build/build_supplement_v2_5.py",
+      "manuscript/build/build_variable_dictionary_v2_5.py"
+    ]
+  },
+  "xlsx": {
+    "readiness": {
+      "sheets": [
+        {
+          "name": "Agent_completed",
+          "max_row": 11,
+          "max_column": 7
+        },
+        {
+          "name": "Facts_from_author",
+          "max_row": 7,
+          "max_column": 7
+        },
+        {
+          "name": "Author_actions",
+          "max_row": 6,
+          "max_column": 7
+        }
+      ]
+    },
+    "dict_xlsx": {
+      "sheets": [
+        {
+          "name": "variable_dictionary",
+          "max_row": 69,
+          "max_column": 6
+        }
+      ]
+    }
+  },
+  "docx_text": {
+    "title_main": true,
+    "keywords_six": true,
+    "ventriculitis_not_keyword_section": true,
+    "funding_exact": true,
+    "ethics_physionet": true,
+    "eicu_no_growth": true,
+    "model_gate_no_coefficients": true,
+    "cover_title": true,
+    "packet_cr_placeholder": true
+  },
+  "validator": {
+    "exit_code": 0,
+    "tail": "{\n  \"all_passed\": true,\n  \"failed\": []\n}\n"
+  },
+  "supplement_raw_identifiers_before_s11": [],
+  "hard_fail": [],
+  "passed": true
+}

@@ -1,0 +1,94 @@
+{
+  "audit_date": "2026-12-25",
+  "source_database": "eICU-CRD 2.0 (nested directory, read-only)",
+  "cohort_rule": "adult (>=18) SAH diagnosis string AND ventriculostomy/CSF drainage treatment string; deduplicated by health-system stay",
+  "locked_v2_4_values": {
+    "cohort_n": 150,
+    "ever_csf_cultured_n": 2,
+    "csf_micro_rows": 8,
+    "named_isolate_patients": 0,
+    "code_infection_patients": 7,
+    "code_lab_overlap": 0
+  },
+  "reproduced_counts": {
+    "cohort_n": 150,
+    "sah_diagnosis_stays": 888,
+    "evd_treatment_stays": 737,
+    "ever_csf_cultured_n": 2,
+    "csf_micro_rows": 8,
+    "named_isolate_patients": 0,
+    "code_infection_patients": 7,
+    "code_lab_overlap": 0,
+    "matches_locked_v2_4": {
+      "cohort_n": {
+        "reproduced": 150,
+        "derived": 150,
+        "match": true
+      },
+      "ever_csf_cultured_n": {
+        "reproduced": 2,
+        "derived": 2,
+        "match": true
+      },
+      "csf_micro_rows": {
+        "reproduced": 8,
+        "derived": 8,
+        "match": true
+      },
+      "csf_micro_lab_positive_patients": {
+        "reproduced": 0,
+        "derived": 0,
+        "match": true
+      },
+      "code_infection_patients_n": {
+        "reproduced": 7,
+        "derived": 7,
+        "match": true
+      },
+      "code_and_lab_positive": {
+        "reproduced": 0,
+        "derived": 0,
+        "match": true
+      }
+    },
+    "stays_with_any_microLab_row": 4,
+    "stays_with_CSF_microLab_row": 2,
+    "stays_with_nonCSF_microLab_only": 2,
+    "stays_without_any_microLab_row": 146,
+    "nonCSF_micro_rows_cohort": 19,
+    "csf_organism_bucket_counts": {
+      "no growth": 1,
+      "non-isolate label": 7
+    },
+    "stays_with_CSF_name_lab_row": 85,
+    "csf_name_lab_distinct_names": [
+      "WBC's in cerebrospinal fluid",
+      "glucose - CSF",
+      "protein - CSF"
+    ]
+  },
+  "encounter_classification": {
+    "explicit_no_growth_CSF_specimens": 1,
+    "culture_performed_no_positive_organism_unresolved": 1,
+    "true_clinical_infection_adjudication_available": false,
+    "note_free_text_adjudication_available": false,
+    "AST_evidence_encounters": 0
+  },
+  "code_positive_summary": {
+    "patients": 7,
+    "matched_strings": [
+      "infectious diseases|CNS infections|meningitis",
+      "infectious diseases|head and neck infections|abscess - head and neck|mastoiditis",
+      "neurologic|infectious disease of nervous system|meningitis",
+      "neurologic|infectious disease of nervous system|meningitis|acute",
+      "neurologic|infectious disease of nervous system|meningitis|acute|bacterial",
+      "neurologic|infectious disease of nervous system|meningitis|after neurosurgical procedure"
+    ]
+  },
+  "limitations": [
+    "No local eICU data dictionary CSV; field semantics rely on PhysioNet documentation and controlled labels.",
+    "Clinical infection adjudication, EVD insertion/removal timestamps and catheter-days are not reconstructable from these tables.",
+    "Non-CSF cultures are reported separately and are not part of the CSF isolate tally.",
+    "Sparse free-text notes are structured fragments and do not constitute adjudication."
+  ]
+}

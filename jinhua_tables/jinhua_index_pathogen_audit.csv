@@ -1,0 +1,4 @@
+scope,unit,cohort_n,csf_rows,csf_culture_pkg_rows,csf_specimens_key1,csf_specimens_key2,positive_specimens,positive_patients,isolate_rows,unique_organisms,repeat_isolate_patients,multi_isolate_specimens,ast_csf_rows,ast_csf_patients,ast_s,ast_i,ast_r
+adult_I60_neurosurg,patient_index_hadm,1238,1389,1386,702,701,24,12,25,13,2,1,373,12,114,24,235
+EVD_verified_T1or2,patient_index_hadm,146,215,215,110,110,1,1,1,1,0,0,7,1,6,0,1
+legacy_old171,patient_index_hadm,171,422,422,211,211,2,2,3,3,0,1,41,2,17,2,22

@@ -1,0 +1,2980 @@
+{
+  "repo_root": ".",
+  "scan_date": "2026-12-25",
+  "file_count": 87,
+  "total_bytes": 762071,
+  "suffix_counts": {
+    "(none)": 1,
+    ".csv": 43,
+    ".json": 16,
+    ".md": 6,
+    ".py": 14,
+    ".pdf": 4,
+    ".png": 4,
+    ".txt": 1,
+    ".xlsx": 1
+  },
+  "clean_for_public_release": true,
+  "blocking_file_count": 0,
+  "blocking": [],
+  "schema_field_name_references": [
+    "hadm",
+    "hadm_id",
+    "itemid",
+    "patientunitstayid",
+    "stay_id",
+    "subject",
+    "subject_id"
+  ],
+  "whitelisted_emails": [
+    "jyin@dmu.edu.cn",
+    "liuzl02@dmu.edu.cn",
+    "zhangwh05@dmu.edu.cn"
+  ],
+  "data_tables": [
+    {
+      "path": "audit/availability_summary.csv",
+      "format": "csv",
+      "data_rows": 25,
+      "columns": 8,
+      "headers": [
+        "cohort",
+        "timeline_category",
+        "metric",
+        "n",
+        "denominator",
+        "pct",
+        "grade",
+        "missing_fields"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/geo_tables/geo_dataset_audit.csv",
+      "format": "csv",
+      "data_rows": 10,
+      "columns": 20,
+      "headers": [
+        "accession",
+        "citation",
+        "title",
+        "url",
+        "organism",
+        "age_group",
+        "compartment",
+        "disease_definition",
+        "control_definition",
+        "n_by_group",
+        "assay",
+        "platform",
+        "processed_file_type",
+        "processed_availability",
+        "batch_notes",
+        "infection_definition",
+        "relevance_to_evd",
+        "decision",
+        "reason",
+        "accessed_date"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [
+          "23512133",
+          "23515576",
+          "31443725",
+          "33382973",
+          "36119025",
+          "40633592",
+          "40795373"
+        ],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/eicu_cascade.csv",
+      "format": "csv",
+      "data_rows": 1,
+      "columns": 10,
+      "headers": [
+        "source",
+        "cohort_n",
+        "ever_csf_cultured_n",
+        "ever_csf_cultured_pct",
+        "csf_micro_rows",
+        "csf_micro_lab_positive_patients",
+        "code_infection_patients_n",
+        "code_and_lab_positive",
+        "lab_positive_not_code",
+        "code_positive_not_lab"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/mimic_abx_by_cohort.csv",
+      "format": "csv",
+      "data_rows": 53,
+      "columns": 3,
+      "headers": [
+        "drug",
+        "patients_all",
+        "patients_pe"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/mimic_ast.csv",
+      "format": "csv",
+      "data_rows": 22,
+      "columns": 6,
+      "headers": [
+        "ab_name",
+        "tested",
+        "S",
+        "I",
+        "R",
+        "susceptible_pct"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/mimic_cascade.csv",
+      "format": "csv",
+      "data_rows": 2,
+      "columns": 11,
+      "headers": [
+        "cohort_definition",
+        "cohort_n",
+        "ever_cultured_n",
+        "ever_cultured_pct",
+        "csf_specimens_n",
+        "specimens_per_cohort_patient",
+        "specimens_per_cultured_patient",
+        "positive_specimens_n",
+        "positive_patients_n",
+        "true_infection_patients_n",
+        "possible_contamination_patients_n"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/mimic_outcomes_by_group.csv",
+      "format": "csv",
+      "data_rows": 6,
+      "columns": 10,
+      "headers": [
+        "cohort_definition",
+        "group",
+        "n",
+        "deaths",
+        "death_pct",
+        "death_wilson95",
+        "median_hosp_los",
+        "iqr_hosp_los",
+        "median_icu_los",
+        "iqr_icu_los"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/mimic_pathogens.csv",
+      "format": "csv",
+      "data_rows": 13,
+      "columns": 4,
+      "headers": [
+        "org_norm",
+        "isolate_rows",
+        "specimens",
+        "patients"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/secondary_sources_inventory.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 4,
+      "headers": [
+        "source",
+        "availability_status",
+        "note",
+        "detail"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/summary_metrics.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 15,
+      "headers": [
+        "source",
+        "cohort_definition",
+        "cohort_n",
+        "ever_cultured_n",
+        "ever_cultured_pct",
+        "ever_cultured_wilson95",
+        "csf_specimens_n",
+        "positive_specimens_n",
+        "positive_patients_n",
+        "positive_pct",
+        "positive_wilson95",
+        "true_infection_n",
+        "contamination_n",
+        "true_infection_per_100_cultured",
+        "true_infection_per_100_specimens"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "data/upstream_small/table1_baseline.csv",
+      "format": "csv",
+      "data_rows": 6,
+      "columns": 4,
+      "headers": [
+        "Characteristic",
+        "MIMIC-IV_PE",
+        "MIMIC-IV_all",
+        "eICU-CRD"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/cross_center_funnel.csv",
+      "format": "csv",
+      "data_rows": 6,
+      "columns": 12,
+      "headers": [
+        "source",
+        "cohort_n",
+        "unknown_n",
+        "culture_negative_n",
+        "culture_positive_n",
+        "positive_specimens",
+        "isolate_rows",
+        "distinct_organisms",
+        "ast_rows",
+        "ast_patients",
+        "positive_wilson95",
+        "caveat"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_antibiotic_exposure_summary.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 5,
+      "headers": [
+        "cohort",
+        "exposure_class",
+        "prescriptions",
+        "patients",
+        "routes_included"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_antibiotic_generic.csv",
+      "format": "csv",
+      "data_rows": 103,
+      "columns": 5,
+      "headers": [
+        "cohort",
+        "generic",
+        "route",
+        "prescriptions",
+        "patients"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_bridge_old171.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 2,
+      "headers": [
+        "metric",
+        "n"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_cohort_audit.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 3,
+      "headers": [
+        "definition",
+        "n_admissions",
+        "n_subjects"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_cohort_flag_dictionary.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 2,
+      "headers": [
+        "flag",
+        "definition"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_csf_lab_availability.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 14,
+      "headers": [
+        "cohort",
+        "cohort_n",
+        "glucose_patients",
+        "glucose_pct",
+        "protein_patients",
+        "protein_pct",
+        "chloride_patients",
+        "chloride_pct",
+        "wbc_nucleated_patients",
+        "wbc_nucleated_pct",
+        "segmented_neutrophil_patients",
+        "segmented_neutrophil_pct",
+        "mononuclear_patients",
+        "mononuclear_pct"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_death_consistency.csv",
+      "format": "csv",
+      "data_rows": 4,
+      "columns": 9,
+      "headers": [
+        "cohort",
+        "n",
+        "fp_die",
+        "mr_disease_outcome_die",
+        "mr_expire_flag_yes",
+        "fp_vs_mr_die_agreement",
+        "fp_vs_expire_agreement",
+        "disagree_fp_die_mr_alive",
+        "disagree_fp_alive_mr_die"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_evd_dwell_feasibility.csv",
+      "format": "csv",
+      "data_rows": 4,
+      "columns": 2,
+      "headers": [
+        "item",
+        "note"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_antibiotic_exposure.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 6,
+      "headers": [
+        "cohort",
+        "unit",
+        "exposure_class",
+        "prescriptions",
+        "patients",
+        "routes_included"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_antibiotic_generic.csv",
+      "format": "csv",
+      "data_rows": 103,
+      "columns": 5,
+      "headers": [
+        "cohort",
+        "generic",
+        "route",
+        "prescriptions",
+        "patients"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_csf_lab_availability.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 15,
+      "headers": [
+        "cohort",
+        "unit",
+        "cohort_n",
+        "glucose_patients",
+        "glucose_pct",
+        "protein_patients",
+        "protein_pct",
+        "chloride_patients",
+        "chloride_pct",
+        "wbc_nucleated_patients",
+        "wbc_nucleated_pct",
+        "segmented_neutrophil_patients",
+        "segmented_neutrophil_pct",
+        "mononuclear_patients",
+        "mononuclear_pct"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_definitions.csv",
+      "format": "csv",
+      "data_rows": 9,
+      "columns": 7,
+      "headers": [
+        "cohort",
+        "definition",
+        "n",
+        "deaths",
+        "death_pct",
+        "median_hosp_los",
+        "note"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_denominator_audit.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 16,
+      "headers": [
+        "cohort",
+        "unit",
+        "cohort_n",
+        "csf_specimens_key1",
+        "csf_specimens_key2",
+        "positive_specimens",
+        "positive_patients",
+        "isolate_rows",
+        "unique_organisms",
+        "ast_csf_rows",
+        "ast_csf_patients",
+        "systemic_rx",
+        "systemic_patients",
+        "it_rx",
+        "it_patients",
+        "lab_glucose_pct"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_pathogen_audit.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 18,
+      "headers": [
+        "scope",
+        "unit",
+        "cohort_n",
+        "csf_rows",
+        "csf_culture_pkg_rows",
+        "csf_specimens_key1",
+        "csf_specimens_key2",
+        "positive_specimens",
+        "positive_patients",
+        "isolate_rows",
+        "unique_organisms",
+        "repeat_isolate_patients",
+        "multi_isolate_specimens",
+        "ast_csf_rows",
+        "ast_csf_patients",
+        "ast_s",
+        "ast_i",
+        "ast_r"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_it_antibiotic.csv",
+      "format": "csv",
+      "data_rows": 4,
+      "columns": 5,
+      "headers": [
+        "cohort",
+        "generic",
+        "route",
+        "prescriptions",
+        "patients"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_med_by_route.csv",
+      "format": "csv",
+      "data_rows": 27,
+      "columns": 4,
+      "headers": [
+        "cohort",
+        "route",
+        "prescriptions",
+        "patients"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_pathogen_denominator_audit.csv",
+      "format": "csv",
+      "data_rows": 5,
+      "columns": 17,
+      "headers": [
+        "scope",
+        "micro_rows_total",
+        "csf_rows",
+        "csf_culture_pkg_rows",
+        "csf_specimens_key1",
+        "csf_specimens_key2",
+        "positive_specimens",
+        "positive_patients",
+        "isolate_rows",
+        "unique_organisms",
+        "repeat_isolate_patients",
+        "multi_isolate_specimens",
+        "ast_csf_rows",
+        "ast_csf_patients",
+        "ast_s",
+        "ast_i",
+        "ast_r"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_patient_level_all_admissions_sensitivity.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 9,
+      "headers": [
+        "cohort",
+        "unit",
+        "group",
+        "n",
+        "deaths",
+        "death_pct",
+        "death_wilson95",
+        "median_hosp_los_days",
+        "iqr_hosp_los_days"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_patient_level_three_group.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 13,
+      "headers": [
+        "cohort",
+        "unit",
+        "group",
+        "n",
+        "deaths",
+        "death_pct",
+        "death_wilson95",
+        "male_n",
+        "male_pct",
+        "median_age",
+        "iqr_age",
+        "median_hosp_los_days",
+        "iqr_hosp_los_days"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_positive_definitions_outcomes.csv",
+      "format": "csv",
+      "data_rows": 9,
+      "columns": 8,
+      "headers": [
+        "cohort",
+        "definition",
+        "n",
+        "deaths",
+        "death_pct",
+        "median_hosp_los",
+        "iqr_hosp_los",
+        "note"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_specimen_category_breakdown.csv",
+      "format": "csv",
+      "data_rows": 4,
+      "columns": 9,
+      "headers": [
+        "scope",
+        "csf_rows",
+        "csf_culture_pkg_rows",
+        "dedup_specimens",
+        "positive_specimens",
+        "no_growth_specimens",
+        "smear_only_specimens",
+        "smear_morphology_rows",
+        "no_growth_rows"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_subject_audit.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 4,
+      "headers": [
+        "cohort",
+        "admissions",
+        "subjects",
+        "subjects_with_multiple_admissions"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_three_group_outcomes.csv",
+      "format": "csv",
+      "data_rows": 12,
+      "columns": 12,
+      "headers": [
+        "cohort",
+        "group",
+        "n",
+        "deaths",
+        "death_pct",
+        "death_wilson95",
+        "male_n",
+        "male_pct",
+        "median_age",
+        "iqr_age",
+        "median_hosp_los_days",
+        "iqr_hosp_los_days"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "v2_tables/v2_code_metrics_culture_reference.csv",
+      "format": "csv",
+      "data_rows": 2,
+      "columns": 17,
+      "headers": [
+        "cohort_definition",
+        "cultured_n",
+        "culture_positive_ref",
+        "culture_negative_ref",
+        "TP",
+        "FP",
+        "FN",
+        "TN",
+        "sensitivity",
+        "sensitivity_wilson95",
+        "specificity",
+        "specificity_wilson95",
+        "PPV",
+        "PPV_wilson95",
+        "NPV",
+        "NPV_wilson95",
+        "reference_note"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "v2_tables/v2_full_cohort_code_overlap.csv",
+      "format": "csv",
+      "data_rows": 2,
+      "columns": 9,
+      "headers": [
+        "cohort_definition",
+        "cohort_n",
+        "code_positive_total",
+        "culture_positive_total",
+        "code_pos_and_culture_pos",
+        "code_pos_culture_neg_cultured",
+        "code_pos_uncultured",
+        "culture_pos_code_neg",
+        "note"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "v2_tables/v2_pathogen_denominator_audit.csv",
+      "format": "csv",
+      "data_rows": 2,
+      "columns": 12,
+      "headers": [
+        "cohort_definition",
+        "cohort_n",
+        "positive_patients",
+        "positive_specimen_rows",
+        "isolate_rows",
+        "distinct_organisms",
+        "repeat_concordant_patient_org_pairs",
+        "repeat_concordant_patients",
+        "multi_strain_patients",
+        "ast_test_rows",
+        "ast_patients",
+        "denominator_note"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "v2_tables/v2_pe_positive_definitions_outcomes.csv",
+      "format": "csv",
+      "data_rows": 5,
+      "columns": 12,
+      "headers": [
+        "group",
+        "n",
+        "deaths",
+        "death_pct",
+        "death_wilson95",
+        "median_hosp_los",
+        "iqr_hosp_los",
+        "median_icu_los",
+        "iqr_icu_los",
+        "evd_duration_n",
+        "median_evd_duration_days",
+        "iqr_evd_duration_days"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "v2_tables/v2_pe_positive_vs_cultured_negative_tests.csv",
+      "format": "csv",
+      "data_rows": 3,
+      "columns": 18,
+      "headers": [
+        "outcome",
+        "n_positive",
+        "n_cultured_negative",
+        "median_positive",
+        "median_cultured_negative",
+        "median_difference_pos_minus_neg",
+        "mw_U",
+        "mw_p_two_sided",
+        "rank_biserial",
+        "cliffs_delta",
+        "bootstrap_median_diff_95pct_ci",
+        "bootstrap_seed",
+        "bootstrap_n",
+        "interpretation",
+        "deaths_positive",
+        "deaths_cultured_negative",
+        "fisher_exact_OR",
+        "fisher_exact_p"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [
+          "20261224"
+        ],
+        "date": [
+          "20261224"
+        ],
+        "other": []
+      }
+    },
+    {
+      "path": "v2_tables/v2_pe_three_group_outcomes.csv",
+      "format": "csv",
+      "data_rows": 4,
+      "columns": 12,
+      "headers": [
+        "group",
+        "n",
+        "deaths",
+        "death_pct",
+        "death_wilson95",
+        "median_hosp_los",
+        "iqr_hosp_los",
+        "median_icu_los",
+        "iqr_icu_los",
+        "evd_duration_n",
+        "median_evd_duration_days",
+        "iqr_evd_duration_days"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "v2_tables/v2_uncultured_code_status.csv",
+      "format": "csv",
+      "data_rows": 2,
+      "columns": 5,
+      "headers": [
+        "cohort_definition",
+        "uncultured_n",
+        "uncultured_code_positive",
+        "uncultured_code_negative",
+        "classification"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "variable_dictionary_v2_5.csv",
+      "format": "csv",
+      "data_rows": 68,
+      "columns": 6,
+      "headers": [
+        "original_field",
+        "human_readable_label",
+        "source_table",
+        "definition",
+        "used_in",
+        "notes"
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    },
+    {
+      "path": "variable_dictionary_v2_5.xlsx",
+      "format": "xlsx",
+      "sheets": [
+        {
+          "sheet": "variable_dictionary",
+          "data_rows": 68,
+          "columns": 6,
+          "headers": [
+            "original_field",
+            "human_readable_label",
+            "source_table",
+            "definition",
+            "used_in",
+            "notes"
+          ]
+        }
+      ],
+      "identity_columns": [],
+      "digit_values": {
+        "pmid": [],
+        "date": [],
+        "other": []
+      }
+    }
+  ],
+  "reviewable_filename_files": [
+    {
+      "path": "jinhua_tables/jinhua_patient_level_all_admissions_sensitivity.csv",
+      "filename_flags": [
+        "reviewable:patient_level"
+      ],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 9,
+        "headers": [
+          "cohort",
+          "unit",
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "median_hosp_los_days",
+          "iqr_hosp_los_days"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      }
+    },
+    {
+      "path": "jinhua_tables/jinhua_patient_level_three_group.csv",
+      "filename_flags": [
+        "reviewable:patient_level"
+      ],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 13,
+        "headers": [
+          "cohort",
+          "unit",
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "male_n",
+          "male_pct",
+          "median_age",
+          "iqr_age",
+          "median_hosp_los_days",
+          "iqr_hosp_los_days"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      }
+    },
+    {
+      "path": "LICENSE_NOTE.md",
+      "filename_flags": [
+        "reviewable:note"
+      ],
+      "data_table": null
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 276,
+      "sha256": "8ad1afe0e546957fa802bfe6120bd28182caacc24388bda9a8b053e6107596db",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "audit/availability_summary.csv",
+      "size_bytes": 4357,
+      "sha256": "d1ca3af42f36efd62e3871e912a60746ad385fe0ce221ac38fd90e980c69d364",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "itemid"
+      ],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 25,
+        "columns": 8,
+        "headers": [
+          "cohort",
+          "timeline_category",
+          "metric",
+          "n",
+          "denominator",
+          "pct",
+          "grade",
+          "missing_fields"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "audit/eicu_source_audit_summary_v2_5.json",
+      "size_bytes": 3239,
+      "sha256": "77daf9acc01a2a02de6f148e0d2e8d265ac96b0fc3cdd577f79ea85d1999de63",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "audit/FIG2_REDRAW_BLOCKER_v2_5.md",
+      "size_bytes": 4420,
+      "sha256": "edf9d8c40ba6f3239a58cedfdd307d0465c0f05d3f344c367181c3ef48c64d30",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "hadm",
+        "subject"
+      ],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "audit/gate_summary.json",
+      "size_bytes": 4424,
+      "sha256": "e8aa387254a0a9a8551c95709fce0fa44e4e5de5bd7b465f45b4ecd831b79b73",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "audit/LOS_ADJUSTED_MODEL_PLAN.md",
+      "size_bytes": 2753,
+      "sha256": "8643387a0aa7144973f60c43a4476254d9ca0393583b0589669412013724a540",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "build/build_author_packet_v2_5.py",
+      "size_bytes": 10787,
+      "sha256": "9d7a61738fa8609d3f654d740a30fc82ab208013b311ea6104fd6f0b7c5f233b",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "build/build_coverletter_v2_5.py",
+      "size_bytes": 8909,
+      "sha256": "74d6b3192563c7350f15eff1057698888b9e94bbb3684520dd1267026bf36442",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "build/build_manuscript_v2_5.py",
+      "size_bytes": 43920,
+      "sha256": "ff5dc0fa0b094e8cc7d75887f942bc61093601213faf64db3f092673028808fc",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "hadm_id",
+        "itemid",
+        "subject"
+      ],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "build/build_readiness_v2_5.py",
+      "size_bytes": 8453,
+      "sha256": "4f741b8dde9118303818a69eac5f9ac0771e6a14380a66383d5576c34c34dbfd",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "build/build_supplement_v2_5.py",
+      "size_bytes": 20706,
+      "sha256": "a6e616d45d21a5efa5483f9d7541dad7fc23971b7091373bd122bc5b21a317d6",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "hadm",
+        "subject"
+      ],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "build/build_variable_dictionary_v2_5.py",
+      "size_bytes": 18222,
+      "sha256": "ca0ca33d4262f9455d2d7452117a1967f1645794b093f99ac56d71ac017fa05c",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "itemid"
+      ],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "build/package_release_v2_5.py",
+      "size_bytes": 5513,
+      "sha256": "7a386e897fe2d5642e456c3b2896eb314e3f5bc31bb0fa9e2e1bb9660f17662d",
+      "filename_flags": [],
+      "content_flags": [
+        "private_name_reference(reviewable):['private_manual_review']"
+      ],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "data/geo_tables/geo_dataset_audit.csv",
+      "size_bytes": 11153,
+      "sha256": "d209dc0733a4a5d973153e96fbd3aeff6ff0d2c6cb1678d7818a152b2ecb232f",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 10,
+        "columns": 20,
+        "headers": [
+          "accession",
+          "citation",
+          "title",
+          "url",
+          "organism",
+          "age_group",
+          "compartment",
+          "disease_definition",
+          "control_definition",
+          "n_by_group",
+          "assay",
+          "platform",
+          "processed_file_type",
+          "processed_availability",
+          "batch_notes",
+          "infection_definition",
+          "relevance_to_evd",
+          "decision",
+          "reason",
+          "accessed_date"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [
+            "23512133",
+            "23515576",
+            "31443725",
+            "33382973",
+            "36119025",
+            "40633592",
+            "40795373"
+          ],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/geo_tables/geo_final_decision.json",
+      "size_bytes": 8442,
+      "sha256": "6177b1a4d506d39c1f55182b946e6b81f9f3c5621d01ddfed8ec7082735fd79d",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "data/references_vancouver.md",
+      "size_bytes": 14038,
+      "sha256": "380f63157443fa9ea378ec48138ba62787d81e2a7c7aab5ce591eb40c1736d8c",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/eicu_cascade.csv",
+      "size_bytes": 235,
+      "sha256": "6762693201758b3a01b0a26738ab592809b0f065f3f7a129c27180eb0cbbd20e",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 1,
+        "columns": 10,
+        "headers": [
+          "source",
+          "cohort_n",
+          "ever_csf_cultured_n",
+          "ever_csf_cultured_pct",
+          "csf_micro_rows",
+          "csf_micro_lab_positive_patients",
+          "code_infection_patients_n",
+          "code_and_lab_positive",
+          "lab_positive_not_code",
+          "code_positive_not_lab"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/mimic_abx_by_cohort.csv",
+      "size_bytes": 1501,
+      "sha256": "399bdfb068f339106bd6639c890071ebd38d91946b1b31194b031884f7a022d9",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 53,
+        "columns": 3,
+        "headers": [
+          "drug",
+          "patients_all",
+          "patients_pe"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/mimic_ast.csv",
+      "size_bytes": 643,
+      "sha256": "6e478741d8874d1fa20988ecc9086774ba3155166da04ce9c0998a22a4a5460a",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 22,
+        "columns": 6,
+        "headers": [
+          "ab_name",
+          "tested",
+          "S",
+          "I",
+          "R",
+          "susceptible_pct"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/mimic_cascade.csv",
+      "size_bytes": 359,
+      "sha256": "fed1542b04f2e3a5191b393c58612d88f96f5295fc5aab13a9bf57442dd1fac9",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 2,
+        "columns": 11,
+        "headers": [
+          "cohort_definition",
+          "cohort_n",
+          "ever_cultured_n",
+          "ever_cultured_pct",
+          "csf_specimens_n",
+          "specimens_per_cohort_patient",
+          "specimens_per_cultured_patient",
+          "positive_specimens_n",
+          "positive_patients_n",
+          "true_infection_patients_n",
+          "possible_contamination_patients_n"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/mimic_outcomes_by_group.csv",
+      "size_bytes": 732,
+      "sha256": "13760eca41dc8f8d44bebebccf2a95279f25ea1abdac08b945535d96ceca1666",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 6,
+        "columns": 10,
+        "headers": [
+          "cohort_definition",
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "median_hosp_los",
+          "iqr_hosp_los",
+          "median_icu_los",
+          "iqr_icu_los"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/mimic_pathogens.csv",
+      "size_bytes": 472,
+      "sha256": "4ee7e35fd5389780727fd6e8d7119fa5b5ad021c9c2465182774e620d9364d1e",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 13,
+        "columns": 4,
+        "headers": [
+          "org_norm",
+          "isolate_rows",
+          "specimens",
+          "patients"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/secondary_sources_inventory.csv",
+      "size_bytes": 1509,
+      "sha256": "45544a0d87a3590942237cf602aa468051e08978dfce6220cca07ae7dfa5803c",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "hadm_id",
+        "subject_id"
+      ],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 4,
+        "headers": [
+          "source",
+          "availability_status",
+          "note",
+          "detail"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/summary_metrics.csv",
+      "size_bytes": 593,
+      "sha256": "c900d8927bea5beb76eb406aeee9354c8ae5a8b62ab2e0c3c6ace7ed4ba01147",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 15,
+        "headers": [
+          "source",
+          "cohort_definition",
+          "cohort_n",
+          "ever_cultured_n",
+          "ever_cultured_pct",
+          "ever_cultured_wilson95",
+          "csf_specimens_n",
+          "positive_specimens_n",
+          "positive_patients_n",
+          "positive_pct",
+          "positive_wilson95",
+          "true_infection_n",
+          "contamination_n",
+          "true_infection_per_100_cultured",
+          "true_infection_per_100_specimens"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "data/upstream_small/table1_baseline.csv",
+      "size_bytes": 415,
+      "sha256": "b546872d1848dd1f8d8d7745b2a8190a6ae18ff432772fa80517b28c544c443c",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 6,
+        "columns": 4,
+        "headers": [
+          "Characteristic",
+          "MIMIC-IV_PE",
+          "MIMIC-IV_all",
+          "eICU-CRD"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig1_ascertainment_cascade.pdf",
+      "size_bytes": 16931,
+      "sha256": "fcfff497f9498eb1a884c31391b6ed9664f75e9a6edaf70429787ad65ec4bb0b",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig1_ascertainment_cascade.png",
+      "size_bytes": 62538,
+      "sha256": "f7fea00c59b9dec2209f961db8f7957f6539bb88a1cfc808613befd774012cc3",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig2_pathogens.pdf",
+      "size_bytes": 16414,
+      "sha256": "61c80b61a90adb79fda913ce9b2148d73c6798a2f97451235aaea9a9ee5b95f7",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig2_pathogens.png",
+      "size_bytes": 52640,
+      "sha256": "e2bef7e1709ca97edb31e2cec39895f12129ffbdb30744af11b3df138baa2355",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig3_ast.pdf",
+      "size_bytes": 20493,
+      "sha256": "629bdb4c483226b8728dd68cfae8c227dcc3f10e80070d522599d23b9abf1576",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig3_ast.png",
+      "size_bytes": 51750,
+      "sha256": "b1efd923df56bc109fab6fc15e3e18acaa0c9a3a1fe6949bc318348a76337a7d",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig4_literature_flow.pdf",
+      "size_bytes": 35534,
+      "sha256": "30b5d53e93d59d16041df1dfbd5ed284622f5e77a406ac2fed62c1ef3a0527e3",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "Figures/Fig4_literature_flow.png",
+      "size_bytes": 189939,
+      "sha256": "e4685cd3a2813952c174d5c278e024e68afc860c9df5409786e50e05fb2db76f",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/cross_center_funnel.csv",
+      "size_bytes": 1161,
+      "sha256": "df2adbedee6649823cf8ab0f1ffc2c57eb74fcb8e6ac30e6ace9a99a6ed86d3d",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 6,
+        "columns": 12,
+        "headers": [
+          "source",
+          "cohort_n",
+          "unknown_n",
+          "culture_negative_n",
+          "culture_positive_n",
+          "positive_specimens",
+          "isolate_rows",
+          "distinct_organisms",
+          "ast_rows",
+          "ast_patients",
+          "positive_wilson95",
+          "caveat"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_antibiotic_exposure_summary.csv",
+      "size_bytes": 657,
+      "sha256": "995e45bf335ff6996605f5aead093b09bad8a5f21860c6d66f23b60b2d3cebf8",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 5,
+        "headers": [
+          "cohort",
+          "exposure_class",
+          "prescriptions",
+          "patients",
+          "routes_included"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_antibiotic_generic.csv",
+      "size_bytes": 4127,
+      "sha256": "46106a2b52e7def3e246af0dddaf37aeda0233255bf7bf770e1ce9abb28746cc",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 103,
+        "columns": 5,
+        "headers": [
+          "cohort",
+          "generic",
+          "route",
+          "prescriptions",
+          "patients"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_bridge_old171.csv",
+      "size_bytes": 278,
+      "sha256": "4965cbfd7bc25c44a0cd13b1fb9d5a80268019fbc5db2bcce49be63c74979572",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 2,
+        "headers": [
+          "metric",
+          "n"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_cohort_audit.csv",
+      "size_bytes": 404,
+      "sha256": "c35dde680955db21478b5f0e51588ead0e8a5a97d2cadc74b779aa5880cecae3",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 3,
+        "headers": [
+          "definition",
+          "n_admissions",
+          "n_subjects"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_cohort_flag_dictionary.csv",
+      "size_bytes": 815,
+      "sha256": "6d3069e1d0478f41ff1965f91d8f0c2782da63a7fc1a161fae77c07fbc8724c0",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 2,
+        "headers": [
+          "flag",
+          "definition"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_csf_lab_availability.csv",
+      "size_bytes": 464,
+      "sha256": "70991de1b30734b84cfb0e9b6d13746ab1f0686f8ee3a326d1c06f24f162f285",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 14,
+        "headers": [
+          "cohort",
+          "cohort_n",
+          "glucose_patients",
+          "glucose_pct",
+          "protein_patients",
+          "protein_pct",
+          "chloride_patients",
+          "chloride_pct",
+          "wbc_nucleated_patients",
+          "wbc_nucleated_pct",
+          "segmented_neutrophil_patients",
+          "segmented_neutrophil_pct",
+          "mononuclear_patients",
+          "mononuclear_pct"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_death_consistency.csv",
+      "size_bytes": 334,
+      "sha256": "598e2ff5821cd15f36b6f6e65d14767ec0c409e6358069abf36fa62ff25d5538",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 4,
+        "columns": 9,
+        "headers": [
+          "cohort",
+          "n",
+          "fp_die",
+          "mr_disease_outcome_die",
+          "mr_expire_flag_yes",
+          "fp_vs_mr_die_agreement",
+          "fp_vs_expire_agreement",
+          "disagree_fp_die_mr_alive",
+          "disagree_fp_alive_mr_die"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_evd_dwell_feasibility.csv",
+      "size_bytes": 601,
+      "sha256": "53a189b57286c439164a87d67ed8873739f78d2798ff1c2cf192c0b6b43b67b1",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 4,
+        "columns": 2,
+        "headers": [
+          "item",
+          "note"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_antibiotic_exposure.csv",
+      "size_bytes": 890,
+      "sha256": "4b00efe3ea5c9782e7852ea255ec2810cd5d3da69b4cae23103510e83733ae7e",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 6,
+        "headers": [
+          "cohort",
+          "unit",
+          "exposure_class",
+          "prescriptions",
+          "patients",
+          "routes_included"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_antibiotic_generic.csv",
+      "size_bytes": 4127,
+      "sha256": "a1a3f56806a8c7d35a67b4143b44c05883360c5b75ecefec1da13248af2160ab",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 103,
+        "columns": 5,
+        "headers": [
+          "cohort",
+          "generic",
+          "route",
+          "prescriptions",
+          "patients"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_csf_lab_availability.csv",
+      "size_bytes": 526,
+      "sha256": "7762380d3ec86715dd3a20702cb8d178d19b29fb79e00fbc9474419eb10e28d6",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 15,
+        "headers": [
+          "cohort",
+          "unit",
+          "cohort_n",
+          "glucose_patients",
+          "glucose_pct",
+          "protein_patients",
+          "protein_pct",
+          "chloride_patients",
+          "chloride_pct",
+          "wbc_nucleated_patients",
+          "wbc_nucleated_pct",
+          "segmented_neutrophil_patients",
+          "segmented_neutrophil_pct",
+          "mononuclear_patients",
+          "mononuclear_pct"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_definitions.csv",
+      "size_bytes": 1073,
+      "sha256": "f479bfa1a57b5f25213875abdc80e8c2150e76cce2f9eaf3a706d393491104c8",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "hadm"
+      ],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 9,
+        "columns": 7,
+        "headers": [
+          "cohort",
+          "definition",
+          "n",
+          "deaths",
+          "death_pct",
+          "median_hosp_los",
+          "note"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_denominator_audit.csv",
+      "size_bytes": 470,
+      "sha256": "a4c67e2c18cdd9297dd02729b16a8f31c04eaf7e20e7f2543d28066b8d37015c",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 16,
+        "headers": [
+          "cohort",
+          "unit",
+          "cohort_n",
+          "csf_specimens_key1",
+          "csf_specimens_key2",
+          "positive_specimens",
+          "positive_patients",
+          "isolate_rows",
+          "unique_organisms",
+          "ast_csf_rows",
+          "ast_csf_patients",
+          "systemic_rx",
+          "systemic_patients",
+          "it_rx",
+          "it_patients",
+          "lab_glucose_pct"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_index_pathogen_audit.csv",
+      "size_bytes": 509,
+      "sha256": "21949189f76ea92c1f5660fb8e26a0e374f924f94909bd4cc45e660886cd2e82",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 18,
+        "headers": [
+          "scope",
+          "unit",
+          "cohort_n",
+          "csf_rows",
+          "csf_culture_pkg_rows",
+          "csf_specimens_key1",
+          "csf_specimens_key2",
+          "positive_specimens",
+          "positive_patients",
+          "isolate_rows",
+          "unique_organisms",
+          "repeat_isolate_patients",
+          "multi_isolate_specimens",
+          "ast_csf_rows",
+          "ast_csf_patients",
+          "ast_s",
+          "ast_i",
+          "ast_r"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_it_antibiotic.csv",
+      "size_bytes": 239,
+      "sha256": "e35dbf4cda5299e5b01a1f870d7c046ea7d9df3996a3a31284322b1dca433897",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 4,
+        "columns": 5,
+        "headers": [
+          "cohort",
+          "generic",
+          "route",
+          "prescriptions",
+          "patients"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_med_by_route.csv",
+      "size_bytes": 956,
+      "sha256": "889a4088f55effe1f86bfe4f7322dcacc5a87bf8748b2165bf84606b88543efc",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 27,
+        "columns": 4,
+        "headers": [
+          "cohort",
+          "route",
+          "prescriptions",
+          "patients"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_pathogen_denominator_audit.csv",
+      "size_bytes": 588,
+      "sha256": "8993b5f342d862975bb711a5371b25d469af893493349d19c427a3b307777610",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 5,
+        "columns": 17,
+        "headers": [
+          "scope",
+          "micro_rows_total",
+          "csf_rows",
+          "csf_culture_pkg_rows",
+          "csf_specimens_key1",
+          "csf_specimens_key2",
+          "positive_specimens",
+          "positive_patients",
+          "isolate_rows",
+          "unique_organisms",
+          "repeat_isolate_patients",
+          "multi_isolate_specimens",
+          "ast_csf_rows",
+          "ast_csf_patients",
+          "ast_s",
+          "ast_i",
+          "ast_r"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_patient_level_all_admissions_sensitivity.csv",
+      "size_bytes": 1494,
+      "sha256": "25c112018ebebaa82f70bb6279a4edceb9a4e8b34e1c2d28711f8b9da45ab6a0",
+      "filename_flags": [
+        "reviewable:patient_level"
+      ],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 9,
+        "headers": [
+          "cohort",
+          "unit",
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "median_hosp_los_days",
+          "iqr_hosp_los_days"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_patient_level_three_group.csv",
+      "size_bytes": 1636,
+      "sha256": "fe399b5ed7add64c9164a2da10fb4981e442797a115350754fa437a9572a84cf",
+      "filename_flags": [
+        "reviewable:patient_level"
+      ],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 13,
+        "headers": [
+          "cohort",
+          "unit",
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "male_n",
+          "male_pct",
+          "median_age",
+          "iqr_age",
+          "median_hosp_los_days",
+          "iqr_hosp_los_days"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_positive_definitions_outcomes.csv",
+      "size_bytes": 1088,
+      "sha256": "19cdc01bf70e9323a8ab36a4e79748f551b143070f1f7784261a7f24d0690ed2",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 9,
+        "columns": 8,
+        "headers": [
+          "cohort",
+          "definition",
+          "n",
+          "deaths",
+          "death_pct",
+          "median_hosp_los",
+          "iqr_hosp_los",
+          "note"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_specimen_category_breakdown.csv",
+      "size_bytes": 333,
+      "sha256": "af8d951b9f1e2a3de290c65b47755670b712fea4004baf89e9ce9552fb6742fe",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 4,
+        "columns": 9,
+        "headers": [
+          "scope",
+          "csf_rows",
+          "csf_culture_pkg_rows",
+          "dedup_specimens",
+          "positive_specimens",
+          "no_growth_specimens",
+          "smear_only_specimens",
+          "smear_morphology_rows",
+          "no_growth_rows"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_subject_audit.csv",
+      "size_bytes": 151,
+      "sha256": "d33dc2d34c4a0ec1baf364085f8887a8669909a1d9f5b4e6a3f397dffd5ae824",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 4,
+        "headers": [
+          "cohort",
+          "admissions",
+          "subjects",
+          "subjects_with_multiple_admissions"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "jinhua_tables/jinhua_three_group_outcomes.csv",
+      "size_bytes": 1403,
+      "sha256": "bab72a6bd9ff24d5dbb425e04d8fcdc9a49dc13c9ae434091616e911d0b0e409",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 12,
+        "columns": 12,
+        "headers": [
+          "cohort",
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "male_n",
+          "male_pct",
+          "median_age",
+          "iqr_age",
+          "median_hosp_los_days",
+          "iqr_hosp_los_days"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "LICENSE_NOTE.md",
+      "size_bytes": 193,
+      "sha256": "36ff288bab88ac9a1dfd6c22552150bea07889ac73ba71e79a76f32960d846e5",
+      "filename_flags": [
+        "reviewable:note"
+      ],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 8351,
+      "sha256": "cde90cdd7e9c2afba8bcee721c9ae719901f712c00c78122b74be377fe6eba5b",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "hadm_id",
+        "patientunitstayid",
+        "stay_id",
+        "subject_id"
+      ],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 35,
+      "sha256": "94d896f63f0574ebc34aa945de540cf7408916bb14ab26245e5358907a237d00",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "v2_tables/v2_code_metrics_culture_reference.csv",
+      "size_bytes": 622,
+      "sha256": "f25e6f8b248899cd96f240369378cc1be49b7a70c72067a444f1d7d5e7abae8e",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 2,
+        "columns": 17,
+        "headers": [
+          "cohort_definition",
+          "cultured_n",
+          "culture_positive_ref",
+          "culture_negative_ref",
+          "TP",
+          "FP",
+          "FN",
+          "TN",
+          "sensitivity",
+          "sensitivity_wilson95",
+          "specificity",
+          "specificity_wilson95",
+          "PPV",
+          "PPV_wilson95",
+          "NPV",
+          "NPV_wilson95",
+          "reference_note"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "v2_tables/v2_full_cohort_code_overlap.csv",
+      "size_bytes": 397,
+      "sha256": "69f2a2c8e03f506294fae6bc41cb154a4d153a5c106ee5afb702c5981152ea16",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 2,
+        "columns": 9,
+        "headers": [
+          "cohort_definition",
+          "cohort_n",
+          "code_positive_total",
+          "culture_positive_total",
+          "code_pos_and_culture_pos",
+          "code_pos_culture_neg_cultured",
+          "code_pos_uncultured",
+          "culture_pos_code_neg",
+          "note"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "v2_tables/v2_pathogen_denominator_audit.csv",
+      "size_bytes": 599,
+      "sha256": "92f352d935132142e0ac48a0d43aefe57d973601b4dcbfb9c4173a338cafb56c",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 2,
+        "columns": 12,
+        "headers": [
+          "cohort_definition",
+          "cohort_n",
+          "positive_patients",
+          "positive_specimen_rows",
+          "isolate_rows",
+          "distinct_organisms",
+          "repeat_concordant_patient_org_pairs",
+          "repeat_concordant_patients",
+          "multi_strain_patients",
+          "ast_test_rows",
+          "ast_patients",
+          "denominator_note"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "v2_tables/v2_pe_positive_definitions_outcomes.csv",
+      "size_bytes": 648,
+      "sha256": "64d330bb03c45b50524f2750dd7785d9ee003de95b4ecd2650759c2114994519",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 5,
+        "columns": 12,
+        "headers": [
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "median_hosp_los",
+          "iqr_hosp_los",
+          "median_icu_los",
+          "iqr_icu_los",
+          "evd_duration_n",
+          "median_evd_duration_days",
+          "iqr_evd_duration_days"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "v2_tables/v2_pe_positive_vs_cultured_negative_tests.csv",
+      "size_bytes": 725,
+      "sha256": "b9cf9d64fcbb31735086165cb0c15fc7c09d54d645f30c56749fee57ba399420",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 3,
+        "columns": 18,
+        "headers": [
+          "outcome",
+          "n_positive",
+          "n_cultured_negative",
+          "median_positive",
+          "median_cultured_negative",
+          "median_difference_pos_minus_neg",
+          "mw_U",
+          "mw_p_two_sided",
+          "rank_biserial",
+          "cliffs_delta",
+          "bootstrap_median_diff_95pct_ci",
+          "bootstrap_seed",
+          "bootstrap_n",
+          "interpretation",
+          "deaths_positive",
+          "deaths_cultured_negative",
+          "fisher_exact_OR",
+          "fisher_exact_p"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [
+            "20261224"
+          ],
+          "date": [
+            "20261224"
+          ],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "v2_tables/v2_pe_three_group_outcomes.csv",
+      "size_bytes": 534,
+      "sha256": "6fea45ef71fb0bf04e7ff8f4920620e1ad8059f9b80280dfaf02acb54a745b0e",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 4,
+        "columns": 12,
+        "headers": [
+          "group",
+          "n",
+          "deaths",
+          "death_pct",
+          "death_wilson95",
+          "median_hosp_los",
+          "iqr_hosp_los",
+          "median_icu_los",
+          "iqr_icu_los",
+          "evd_duration_n",
+          "median_evd_duration_days",
+          "iqr_evd_duration_days"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "v2_tables/v2_uncultured_code_status.csv",
+      "size_bytes": 248,
+      "sha256": "bc69bc76ca01e5adff56c50255969a8f4fe275154a7d7852ef4ae086cc912042",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 2,
+        "columns": 5,
+        "headers": [
+          "cohort_definition",
+          "uncultured_n",
+          "uncultured_code_positive",
+          "uncultured_code_negative",
+          "classification"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "validation/audit_AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.json",
+      "size_bytes": 4037,
+      "sha256": "726cb5397f203d28604a0e5f86c9ce418b7c060ca3549cb3fcdf934397ed4758",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/audit_Cover_Letter_ARIC_v2_5_closeout_20261225.json",
+      "size_bytes": 4227,
+      "sha256": "a9ffa0f659cab38c0df178281b2f03aed6f36b4c99c48b049cddf9a2fc5ff963",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/audit_EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.json",
+      "size_bytes": 4303,
+      "sha256": "9b3cb0cdd75052b101563d97ce31e51e3500fc4e9ca0b0cc39edb46348a90e38",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/audit_Supplementary_Materials_ARIC_v2_5_closeout_20261225.json",
+      "size_bytes": 4279,
+      "sha256": "958f1031a7a2534a9dd90ed98be818c6a62838288be42f3a843c57f5269f3711",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/build_manifest_v2_5.py",
+      "size_bytes": 3839,
+      "sha256": "71b6cd6afe0247710389b9c32da127e7a8ab6247e25830cde26ca972b9d5c948",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/check_final_consistency.py",
+      "size_bytes": 2099,
+      "sha256": "ead4b27035a3797b3a4bd3fb0ff5108afeaf834f969235451a94d7b5dbd15527",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/enumerate_csv_fields.py",
+      "size_bytes": 815,
+      "sha256": "42d95846a29c0002c7cd5bc27600d8ca284ca47189ff83aba3746712a521834d",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/enumerate_raw_values.py",
+      "size_bytes": 806,
+      "sha256": "644a7f45671284cca9d7b81b1c16a513a3e44cc3f94e0ba7fa1c5ddba349cb44",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/final_consistency_v2_5.json",
+      "size_bytes": 664,
+      "sha256": "0f45d31bea04f66c21634d8d996cc533ea1b5d35e051a0c444f5da8a13a76978",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/funding_ethics_scan_v2_5.json",
+      "size_bytes": 8343,
+      "sha256": "65c3c834cca5fe7779da2d6910d3bee7f700b40fbf8ab9793cbf9a02bb777748",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "itemid",
+        "subject"
+      ],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/funding_ethics_scan_v2_5_deliverables.json",
+      "size_bytes": 636,
+      "sha256": "f37e6b492773b3b8104d75e15b8a4d46d906833249c618aed4b917ef92935f06",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/manifest_v2_5.json",
+      "size_bytes": 3469,
+      "sha256": "b66e5b817e1d2cebb5ff2752d976566545dea5aa3afdc0b25a514368f4a0ebe1",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/organizer_acceptance_v2_5.json",
+      "size_bytes": 5057,
+      "sha256": "dcb1a77f80c62006ef2533ea02464a1245b479058abc71c81ff2e0ba6fa138ce",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/organizer_probe_v2_5.json",
+      "size_bytes": 19192,
+      "sha256": "995b3450ca88c27d0d64ce42335df35ed6bda3c3cfb43239a2ae2daf6836e7fd",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/scan_deliverables_funding_ethics.py",
+      "size_bytes": 3742,
+      "sha256": "0926b5fde2239b92213819ed747afb11c593cb44e7fadd664a2abf3fc6eb163e",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/validation_v2_5.json",
+      "size_bytes": 8322,
+      "sha256": "e431b35461980ba9d7cb19d925576a7a8fe22a3606b2b742d0242222ea8c099b",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/verify_packet_readiness.py",
+      "size_bytes": 2527,
+      "sha256": "da5f57f51fb3a12f0b0dd600e9aa5e282f9fc0d44fb34f66b3ab41b778f9ad0d",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "validation/word_audit_summary_v2_5.json",
+      "size_bytes": 2739,
+      "sha256": "bd9ebe04abe0a6893a88dda4e8b941ba68e4eb2fcfbb4de566a92452b71c325a",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": null,
+      "blocking": []
+    },
+    {
+      "path": "variable_dictionary_v2_5.csv",
+      "size_bytes": 13128,
+      "sha256": "485254c53f35ba0193794ce873357119a9407ea8c5f81877a97e93b67172e83e",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [
+        "itemid"
+      ],
+      "data_table": {
+        "format": "csv",
+        "data_rows": 68,
+        "columns": 6,
+        "headers": [
+          "original_field",
+          "human_readable_label",
+          "source_table",
+          "definition",
+          "used_in",
+          "notes"
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    },
+    {
+      "path": "variable_dictionary_v2_5.xlsx",
+      "size_bytes": 10861,
+      "sha256": "eddcac982cee48db3e2b772aa5834dfbe7decd7e38536d3a8d0ee4f5fe4b2e94",
+      "filename_flags": [],
+      "content_flags": [],
+      "schema_references": [],
+      "data_table": {
+        "format": "xlsx",
+        "sheets": [
+          {
+            "sheet": "variable_dictionary",
+            "data_rows": 68,
+            "columns": 6,
+            "headers": [
+              "original_field",
+              "human_readable_label",
+              "source_table",
+              "definition",
+              "used_in",
+              "notes"
+            ]
+          }
+        ],
+        "identity_columns": [],
+        "digit_values": {
+          "pmid": [],
+          "date": [],
+          "other": []
+        }
+      },
+      "blocking": []
+    }
+  ]
+}

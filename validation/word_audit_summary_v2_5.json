@@ -1,0 +1,70 @@
+{
+  "EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.docx": {
+    "exit": 0,
+    "error_count": 0,
+    "findings": 0,
+    "word_count": 5645,
+    "source": "EVD_surveillance_ARIC_manuscript_v2_4_logic_language_20261225.docx",
+    "target": {
+      "path": "closeout\\manuscript\\EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.docx",
+      "sha256": "bad05d997712c534d6bcb511677b42166213c68820f0583b5d1664225f3d9859",
+      "size": 376151
+    },
+    "source_ref": {
+      "path": "closeout\\source_v2_4\\manuscript\\EVD_surveillance_ARIC_manuscript_v2_4_logic_language_20261225.docx",
+      "sha256": "a4571dde9989fdee608a36fad6b710615f0c20b14cae232a6406530f2b75ad3a",
+      "size": 375279
+    },
+    "report": "audit_EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.json"
+  },
+  "Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx": {
+    "exit": 0,
+    "error_count": 0,
+    "findings": 0,
+    "word_count": 2507,
+    "source": "Supplementary_Materials_ARIC_v2_4_20261225.docx",
+    "target": {
+      "path": "closeout\\manuscript\\Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx",
+      "sha256": "dcb6a710dab772eb9ae06b66baf233c11905663bc6df16a23223740569832ba2",
+      "size": 44309
+    },
+    "source_ref": {
+      "path": "closeout\\source_v2_4\\manuscript\\Supplementary_Materials_ARIC_v2_4_20261225.docx",
+      "sha256": "1d3a2ea8a62ed472176b30708a21154cab7cfa5ba12244418b813e0b9d5164c4",
+      "size": 43083
+    },
+    "report": "audit_Supplementary_Materials_ARIC_v2_5_closeout_20261225.json"
+  },
+  "Cover_Letter_ARIC_v2_5_closeout_20261225.docx": {
+    "exit": 0,
+    "error_count": 0,
+    "findings": 0,
+    "word_count": 851,
+    "source": "Cover_Letter_ARIC_v2_4.docx",
+    "target": {
+      "path": "closeout\\manuscript\\Cover_Letter_ARIC_v2_5_closeout_20261225.docx",
+      "sha256": "8fa4cd1dab9e420e564eccd9d016d3c2e5b9f090fac6406231f3f63706a1485a",
+      "size": 38201
+    },
+    "source_ref": {
+      "path": "closeout\\source_v2_4\\manuscript\\Cover_Letter_ARIC_v2_4.docx",
+      "sha256": "0734e5c32065a365d895ad7523e24fe7991c792c32e54c81aa337659f12c44d6",
+      "size": 38229
+    },
+    "report": "audit_Cover_Letter_ARIC_v2_5_closeout_20261225.json"
+  },
+  "AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.docx": {
+    "exit": 0,
+    "error_count": 0,
+    "findings": 0,
+    "word_count": 822,
+    "source": null,
+    "target": {
+      "path": "closeout\\manuscript\\AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.docx",
+      "sha256": "dd3345bc31aa2ca8417f8caedcd91ead86347fbb1dd7b67f27e0f1a59321788d",
+      "size": 38199
+    },
+    "source_ref": null,
+    "report": "audit_AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.json"
+  }
+}

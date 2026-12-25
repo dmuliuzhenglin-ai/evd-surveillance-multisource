@@ -1,0 +1,3 @@
+cohort_definition,cohort_n,code_positive_total,culture_positive_total,code_pos_and_culture_pos,code_pos_culture_neg_cultured,code_pos_uncultured,culture_pos_code_neg,note
+cohort_pe_timestamped,150,12,14,5,5,2,9,descriptive only; code+ without culture is NOT labelled false positive
+cohort_all_pe_or_icd,354,23,34,14,7,2,20,descriptive only; code+ without culture is NOT labelled false positive

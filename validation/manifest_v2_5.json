@@ -1,0 +1,104 @@
+{
+  "docx": {
+    "EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.docx": {
+      "sha256": "bad05d997712c534d6bcb511677b42166213c68820f0583b5d1664225f3d9859",
+      "size_bytes": 376151,
+      "paragraphs": 155,
+      "tables": 6,
+      "images": 4,
+      "blocker_hits": {}
+    },
+    "Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx": {
+      "sha256": "dcb6a710dab772eb9ae06b66baf233c11905663bc6df16a23223740569832ba2",
+      "size_bytes": 44309,
+      "paragraphs": 39,
+      "tables": 16,
+      "images": 0,
+      "blocker_hits": {}
+    },
+    "Cover_Letter_ARIC_v2_5_closeout_20261225.docx": {
+      "sha256": "8fa4cd1dab9e420e564eccd9d016d3c2e5b9f090fac6406231f3f63706a1485a",
+      "size_bytes": 38201,
+      "paragraphs": 21,
+      "tables": 0,
+      "images": 0,
+      "blocker_hits": {}
+    },
+    "AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.docx": {
+      "sha256": "dd3345bc31aa2ca8417f8caedcd91ead86347fbb1dd7b67f27e0f1a59321788d",
+      "size_bytes": 38199,
+      "paragraphs": 49,
+      "tables": 1,
+      "images": 0,
+      "blocker_hits": {}
+    }
+  },
+  "xlsx": {
+    "SUBMISSION_READINESS_v2_5.xlsx": {
+      "sha256": "2e73ae2ec371f983b039692fd09c5353e056a7a6068d19731cca9adffc3137ac",
+      "size_bytes": 9812,
+      "sheets": {
+        "Agent_completed": 10,
+        "Facts_from_author": 6,
+        "Author_actions": 5
+      },
+      "blocker_hits": {}
+    }
+  },
+  "dict": {
+    "variable_dictionary_v2_5.csv": {
+      "sha256": "485254c53f35ba0193794ce873357119a9407ea8c5f81877a97e93b67172e83e",
+      "size_bytes": 13128
+    },
+    "variable_dictionary_v2_5.xlsx": {
+      "sha256": "eddcac982cee48db3e2b772aa5834dfbe7decd7e38536d3a8d0ee4f5fe4b2e94",
+      "size_bytes": 10861
+    }
+  },
+  "figures": {
+    "Fig1_ascertainment_cascade.pdf": {
+      "sha256": "fcfff497f9498eb1a884c31391b6ed9664f75e9a6edaf70429787ad65ec4bb0b",
+      "size_bytes": 16931
+    },
+    "Fig1_ascertainment_cascade.png": {
+      "sha256": "f7fea00c59b9dec2209f961db8f7957f6539bb88a1cfc808613befd774012cc3",
+      "size_bytes": 62538
+    },
+    "Fig2_pathogens.pdf": {
+      "sha256": "61c80b61a90adb79fda913ce9b2148d73c6798a2f97451235aaea9a9ee5b95f7",
+      "size_bytes": 16414
+    },
+    "Fig2_pathogens.png": {
+      "sha256": "e2bef7e1709ca97edb31e2cec39895f12129ffbdb30744af11b3df138baa2355",
+      "size_bytes": 52640
+    },
+    "Fig3_ast.pdf": {
+      "sha256": "629bdb4c483226b8728dd68cfae8c227dcc3f10e80070d522599d23b9abf1576",
+      "size_bytes": 20493
+    },
+    "Fig3_ast.png": {
+      "sha256": "b1efd923df56bc109fab6fc15e3e18acaa0c9a3a1fe6949bc318348a76337a7d",
+      "size_bytes": 51750
+    },
+    "Fig4_literature_flow.pdf": {
+      "sha256": "30b5d53e93d59d16041df1dfbd5ed284622f5e77a406ac2fed62c1ef3a0527e3",
+      "size_bytes": 35534
+    },
+    "Fig4_literature_flow.png": {
+      "sha256": "e4685cd3a2813952c174d5c278e024e68afc860c9df5409786e50e05fb2db76f",
+      "size_bytes": 189939
+    }
+  },
+  "blocker_findings": {
+    "EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.docx": {},
+    "Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx": {},
+    "Cover_Letter_ARIC_v2_5_closeout_20261225.docx": {},
+    "AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.docx": {},
+    "SUBMISSION_READINESS_v2_5.xlsx": {}
+  },
+  "facts": {
+    "funding_exact_present": true,
+    "ethics_fragment_present": true,
+    "blocker_clean": true
+  }
+}

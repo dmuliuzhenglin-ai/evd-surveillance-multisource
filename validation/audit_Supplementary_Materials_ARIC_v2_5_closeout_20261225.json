@@ -1,0 +1,117 @@
+{
+  "automated_checks_passed": true,
+  "automated_status": "passed",
+  "checks": {
+    "chinese_ascii_double_quotes": {
+      "chinese_paragraph_count": 0,
+      "definition": "U+0022 in non-TOC, non-literal visible text of a logical paragraph whose eligible Han/Unicode-letter ratio is strictly greater than 0.5",
+      "excluded_literal_paragraph_count": 0,
+      "excluded_literal_run_count": 0,
+      "excluded_toc_character_count": 0,
+      "excluded_toc_run_count": 0,
+      "finding_count": 0,
+      "han_letter_ratio_threshold": 0.5,
+      "non_chinese_paragraph_count": 432,
+      "paragraphs_examined": 805,
+      "paragraphs_without_letters": 373,
+      "performed": true,
+      "threshold_operator": ">"
+    },
+    "font_audit": {
+      "cjk_mismatch_checked": true,
+      "cjk_mismatch_run_count": 0,
+      "font_error_count": 0,
+      "han_run_count": 0,
+      "performed": true,
+      "resolved_run_count": 787,
+      "shadowed_run_count": 0,
+      "text_run_count": 787
+    },
+    "source_comparison": {
+      "performed": true
+    },
+    "table_paragraph_first_line_indent": {
+      "body_min_chars": 20,
+      "centered_or_right_aligned_skipped": 0,
+      "definition": "left-aligned or justified running body text (non-whitespace length >= 20, carries sentence punctuation, and has no form/checkbox glyph) inside a *regular data table* has zero effective first-line indent; a regular data table is at least 2 rows x 2 columns, every row has the same cell count, and there is no horizontal gridSpan or vertical vMerge. Tables smaller than 2x2 (single-cell callout boxes, single-row headers, single-column lists) and ragged/merged form-layout tables are exempt, as are centered/right-aligned cells, short labels/headers/fill-in blanks, punctuation-free labels/URLs and form rows, because a first-line indent there is a layout nudge, not prose formatting",
+      "direct_finding_count": 0,
+      "empty_paragraphs_skipped": 16,
+      "finding_count": 0,
+      "form_row_skipped": 0,
+      "inherited_finding_count": 0,
+      "irregular_table_skipped": 0,
+      "no_punctuation_skipped": 171,
+      "paragraphs_examined": 750,
+      "performed": true,
+      "short_label_skipped": 547,
+      "single_cell_table_skipped": 0,
+      "textbox_paragraphs_skipped": 0
+    },
+    "word_count": {
+      "automatic_numbering_markers_included": false,
+      "breakdown": {
+        "chinese_punctuations": 0,
+        "digits": 1082,
+        "english_letters": 14063,
+        "english_punctuations": 690,
+        "english_words": 2070,
+        "han_chars": 0,
+        "number_words": 430,
+        "symbol_chars": 0,
+        "symbol_words": 7
+      },
+      "char_count": 15835,
+      "configured": false,
+      "contract": "larksuite-cli-docxparse-wordcount-v1",
+      "duplicate_textbox_run_count_excluded": 0,
+      "excluded_stories": [
+        "headers",
+        "footers",
+        "footnotes",
+        "endnotes",
+        "comments"
+      ],
+      "expected": {
+        "max": null,
+        "min": null
+      },
+      "hidden_run_count": 0,
+      "inclusive": true,
+      "paragraph_count": 787,
+      "passed": true,
+      "performed": true,
+      "revision_run_count_excluded": 0,
+      "revision_view": "final",
+      "scope": "word/document.xml visible text",
+      "visible_run_count": 787,
+      "word_count": 2507
+    }
+  },
+  "error_count": 0,
+  "error_summary": {
+    "by_code": {},
+    "distinct_codes": 0,
+    "total_findings": 0
+  },
+  "errors": [],
+  "execution_completed": true,
+  "input_valid": true,
+  "mode": "source_compare",
+  "report_budget": {
+    "estimator": "stdlib-cjk-aware-upper-bound",
+    "token_budget": 1630,
+    "trim_level": 0
+  },
+  "reporting_policy": "errors_only",
+  "schema_version": 5,
+  "source": {
+    "path": "closeout\\source_v2_4\\manuscript\\Supplementary_Materials_ARIC_v2_4_20261225.docx",
+    "sha256": "1d3a2ea8a62ed472176b30708a21154cab7cfa5ba12244418b813e0b9d5164c4",
+    "size": 43083
+  },
+  "target": {
+    "path": "closeout\\manuscript\\Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx",
+    "sha256": "dcb6a710dab772eb9ae06b66baf233c11905663bc6df16a23223740569832ba2",
+    "size": 44309
+  }
+}

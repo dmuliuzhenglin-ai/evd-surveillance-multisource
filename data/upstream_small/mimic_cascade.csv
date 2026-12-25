@@ -1,0 +1,3 @@
+cohort_definition,cohort_n,ever_cultured_n,ever_cultured_pct,csf_specimens_n,specimens_per_cohort_patient,specimens_per_cultured_patient,positive_specimens_n,positive_patients_n,true_infection_patients_n,possible_contamination_patients_n
+cohort_all_pe_or_icd,354,247,69.77,709,2.0,2.87,67,34,12,22
+cohort_pe_timestamped,150,111,74.0,344,2.29,3.1,32,14,5,9

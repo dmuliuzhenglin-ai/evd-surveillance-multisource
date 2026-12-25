@@ -1,0 +1,109 @@
+{
+  "main": {
+    "file": "EVD_surveillance_ARIC_manuscript_v2_4_logic_language_20261225.docx",
+    "paragraph_cell_lines": 380,
+    "identifier_hits": [
+      {
+        "line": 9,
+        "pattern": "grant\\s*(no|number|id|code|号)",
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Confirm the funding statement and grant numbers, the institutional ethics approval or exemption reference, and any competing-interest declaration. No funding source is recorded for this re-analysis; do not invent grant numbers.]"
+      },
+      {
+        "line": 24,
+        "pattern": "fund(ing|ed|s)\\s+(?:source|body|agency|provider)|sponsor|supported by|资助",
+        "text": "Adults (age ≥18) with aSAH were identified from diagnoses using ICD-9 code 430 or ICD-10 codes with the I60* prefix. EVD placement was identified by timestamped procedure-events insertion itemids 225456, 226475, 229519 and 229520, or ICD-9 procedure 0221/022, or ICD-10-PCS 009600Z, 009630Z and 009640Z. Non-EVD drainage items were excluded. The first eligible admission per subject was retained. Two MIMIC definitions were carried together: the primary cleanest definition (cohort_pe_timestamped) required an EVD supported by a timestamped procedure-event insertion (n=150); the broader sensitivity definition (cohort_all_pe_or_icd) accepted procedure events or an ICD procedure code (n=354). Drain removal time was recorded only where itemid 227711 appeared, so cohort-level EVD dwell time could not be estimated and was not imputed."
+      },
+      {
+        "line": 85,
+        "pattern": "ethics\\s*committee|ethics\\s*approval|approval\\s*no|exemption\\s*number|IRB\\s*[Nn]o|伦理委员会|批准号|豁免编号|waiver\\s*number",
+        "text": "Ethics approval and consent to participate"
+      },
+      {
+        "line": 86,
+        "pattern": "ethics\\s*committee|ethics\\s*approval|approval\\s*no|exemption\\s*number|IRB\\s*[Nn]o|伦理委员会|批准号|豁免编号|waiver\\s*number",
+        "text": "[AUTHOR CONFIRMATION REQUIRED: The databases used are de-identified and access-controlled; the institutional ethics approval or exemption reference and any consent waiver must be recorded by the authors. No approval number has been invented.]"
+      },
+      {
+        "line": 94,
+        "pattern": "grant\\s*(no|number|id|code|号)",
+        "text": "[AUTHOR CONFIRMATION REQUIRED: No funding source is recorded for this re-analysis; state none received only if confirmed by the authors. Do not invent grant numbers.]"
+      }
+    ],
+    "placeholder_hits": [
+      {
+        "line": 5,
+        "text": "Author order, affiliations and the equal-contribution designation are recorded from prior drafts; final author approval and CRediT confirmation remain pending. [AUTHOR CONFIRMATION REQUIRED: confirm that all authors have read and approved the submitted manuscript, and confirm the final CRediT contributions.]"
+      },
+      {
+        "line": 9,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Confirm the funding statement and grant numbers, the institutional ethics approval or exemption reference, and any competing-interest declaration. No funding source is recorded for this re-analysis; do not invent grant numbers.]"
+      },
+      {
+        "line": 86,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: The databases used are de-identified and access-controlled; the institutional ethics approval or exemption reference and any consent waiver must be recorded by the authors. No approval number has been invented.]"
+      },
+      {
+        "line": 88,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Confirm whether individual consent or a publication consent waiver applies to the retained de-identified/aggregate data.]"
+      },
+      {
+        "line": 90,
+        "text": "MIMIC-IV and eICU-CRD require credentialed access. Jinhua patient-level mapping and master tables remain local; public repository release of scripts and derived aggregate tables, with accession IDs, is pending authorization. The small aggregate tables and production scripts archived with this package are described in the accompanying README."
+      },
+      {
+        "line": 92,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Declare any financial or non-financial conflict; none should be stated unless confirmed by all authors.]"
+      },
+      {
+        "line": 94,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: No funding source is recorded for this re-analysis; state none received only if confirmed by the authors. Do not invent grant numbers.]"
+      },
+      {
+        "line": 96,
+        "text": "ZL and WZ contributed equally to the manuscript; JY is the corresponding author. [AUTHOR CONFIRMATION REQUIRED: Confirm the final CRediT roles for each author, including Wuhao Zhang's specific contribution, which has no source record and must not be invented.]"
+      },
+      {
+        "line": 98,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Record acknowledgements only after author confirmation.]"
+      }
+    ],
+    "full_text_written": "validation/funding_ethics_scan_main.txt"
+  },
+  "supplement": {
+    "file": "Supplementary_Materials_ARIC_v2_4_20261225.docx",
+    "paragraph_cell_lines": 710,
+    "identifier_hits": [],
+    "placeholder_hits": [],
+    "full_text_written": "validation/funding_ethics_scan_supplement.txt"
+  },
+  "cover": {
+    "file": "Cover_Letter_ARIC_v2_4.docx",
+    "paragraph_cell_lines": 21,
+    "identifier_hits": [
+      {
+        "line": 14,
+        "pattern": "grant\\s*(no|number|id|code|号)",
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Before submission, confirm the final CRediT contributions (including Wuhao Zhang's unspecified role), the funding statement and grant numbers, the institutional ethics approval or exemption reference, informed-consent statement, competing interests, the AI/assistant-use statement, the data-availability statement, and final approval by all authors. No grant number, ethics reference or conflict declaration has been invented; these must be completed by the authors.]"
+      }
+    ],
+    "placeholder_hits": [
+      {
+        "line": 1,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Editor name and journal title to be inserted at submission; target journal and final submission remain pending author confirmation.]"
+      },
+      {
+        "line": 3,
+        "text": "On behalf of the author group, we submit for consideration our manuscript entitled “Culture Ascertainment and Infection-Surveillance Denominators in EVD and Broader Neurosurgical Cohorts: A Multi-Database Descriptive Study” as a Research article for Antimicrobial Resistance & Infection Control (ARIC). The manuscript is not under consideration elsewhere, has not been published previously, and no part of it has been submitted to another journal in parallel. Final approval by all authors is still pending confirmation and has not yet been obtained."
+      },
+      {
+        "line": 13,
+        "text": "MIMIC-IV and eICU-CRD are de-identified, publicly access-controlled databases distributed through credentialed access; this analysis used already de-identified structured tables and did not contact identifiable patients. The JinhuaNSICU database has been described in the published literature; local aggregate tables and derivation scripts are archived with this package, while patient-level mapping and master tables remain local. Public repository release of the analysis scripts and derived small result tables, together with accession IDs and metadata, is pending authorization and is recorded as such in the submission checklist."
+      },
+      {
+        "line": 14,
+        "text": "[AUTHOR CONFIRMATION REQUIRED: Before submission, confirm the final CRediT contributions (including Wuhao Zhang's unspecified role), the funding statement and grant numbers, the institutional ethics approval or exemption reference, informed-consent statement, competing interests, the AI/assistant-use statement, the data-availability statement, and final approval by all authors. No grant number, ethics reference or conflict declaration has been invented; these must be completed by the authors.]"
+      }
+    ],
+    "full_text_written": "validation/funding_ethics_scan_cover.txt"
+  }
+}

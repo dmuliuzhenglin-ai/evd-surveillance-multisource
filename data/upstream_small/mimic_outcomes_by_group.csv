@@ -1,0 +1,7 @@
+cohort_definition,group,n,deaths,death_pct,death_wilson95,median_hosp_los,iqr_hosp_los,median_icu_los,iqr_icu_los
+cohort_pe_timestamped,culture_negative,136,36,26.5,"(0.198, 0.345)",18.83,12.72-27.53,16.12,11.15-21.64
+cohort_pe_timestamped,possible_contamination,9,3,33.3,"(0.121, 0.646)",24.51,22.62-35.79,17.91,15.39-24.46
+cohort_pe_timestamped,true_infection,5,0,0.0,"(-0.0, 0.434)",36.99,33.03-38.80,33.0,32.11-35.64
+cohort_all_pe_or_icd,culture_negative,320,84,26.2,"(0.217, 0.313)",18.74,11.78-26.69,14.99,9.89-21.12
+cohort_all_pe_or_icd,possible_contamination,22,3,13.6,"(0.047, 0.333)",26.09,21.97-40.43,21.08,17.52-28.02
+cohort_all_pe_or_icd,true_infection,12,0,0.0,"(0.0, 0.243)",28.53,22.48-37.44,23.0,16.58-32.56

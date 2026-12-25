@@ -1,0 +1,22 @@
+{
+  "main": {
+    "file": "EVD_surveillance_ARIC_manuscript_v2_5_closeout_20261225.docx",
+    "paragraph_cell_lines": 383,
+    "concrete_identifier_hits": []
+  },
+  "supplement": {
+    "file": "Supplementary_Materials_ARIC_v2_5_closeout_20261225.docx",
+    "paragraph_cell_lines": 710,
+    "concrete_identifier_hits": []
+  },
+  "cover": {
+    "file": "Cover_Letter_ARIC_v2_5_closeout_20261225.docx",
+    "paragraph_cell_lines": 21,
+    "concrete_identifier_hits": []
+  },
+  "packet": {
+    "file": "AUTHOR_ETHICS_SUBMISSION_PACKET_v2_5.docx",
+    "paragraph_cell_lines": 61,
+    "concrete_identifier_hits": []
+  }
+}

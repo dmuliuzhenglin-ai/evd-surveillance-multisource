@@ -1,0 +1,13 @@
+flag,definition
+adult,age_num >= 18 from medical_record_front_page.age
+has_I60,diagnosis.csv diagnostic_code starts with I60
+has_S066,diagnosis.csv diagnostic_code starts S06.6
+has_traumatic,S06.6 code or traumatic SAH name
+has_sah_name,diagnosis name contains 蛛网膜下腔 / subarachnoid
+neurosurgery_dept,admission or discharge department English contains Neurosurgery
+aneurysm_tx,surgery name mentions aneurysm clipping/embolization/coil
+evd_tier1_surgery,"operation/surgical record/basic or system anesthesia surgery name explicit EVD, excluding shunt/third ventriculostomy/Omaya/lumbar"
+evd_tier2_order,orders.csv EVD nursing routine order
+evd_tier3_mrtext,medical_record complaint/main diagnosis EVD post-op text only
+evd_any_verified,tier1 OR tier2
+cand_adult_I60,adult + I60 + not traumatic

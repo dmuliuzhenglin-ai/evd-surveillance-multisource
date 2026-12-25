@@ -1,0 +1,3 @@
+cohort_definition,cultured_n,culture_positive_ref,culture_negative_ref,TP,FP,FN,TN,sensitivity,sensitivity_wilson95,specificity,specificity_wilson95,PPV,PPV_wilson95,NPV,NPV_wilson95,reference_note
+cohort_pe_timestamped,111,14,97,5,5,9,92,0.3571,"(0.1634, 0.6124)",0.9485,"(0.885, 0.9778)",0.5,"(0.2366, 0.7634)",0.9109,"(0.8393, 0.9524)","culture isolate reference; imperfect, not clinical ventriculitis"
+cohort_all_pe_or_icd,247,34,213,14,7,20,206,0.4118,"(0.2637, 0.5778)",0.9671,"(0.9337, 0.984)",0.6667,"(0.4537, 0.8281)",0.9115,"(0.8673, 0.942)","culture isolate reference; imperfect, not clinical ventriculitis"

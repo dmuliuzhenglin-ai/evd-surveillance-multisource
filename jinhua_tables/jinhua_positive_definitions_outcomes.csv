@@ -1,0 +1,10 @@
+cohort,definition,n,deaths,death_pct,median_hosp_los,iqr_hosp_los,note
+adult_I60_neurosurg,Def_A_repeat_concordant_isolate,2,0.0,0.0,35.5,34.75-36.25,
+adult_I60_neurosurg,Def_C_single_isolate_exploratory,10,1.0,10.0,18.0,16.25-21.50,
+adult_I60_neurosurg,Def_B_repeat_plus_CSF_inflammation,not_estimable,,,,,CSF inflammatory indices available for only ~57-66% of cohort; no validated threshold rule applied; Def B not estimable
+EVD_verified_T1or2,Def_A_repeat_concordant_isolate,0,0.0,,,,
+EVD_verified_T1or2,Def_C_single_isolate_exploratory,1,0.0,0.0,44.0,44.00-44.00,
+EVD_verified_T1or2,Def_B_repeat_plus_CSF_inflammation,not_estimable,,,,,CSF inflammatory indices available for only ~57-66% of cohort; no validated threshold rule applied; Def B not estimable
+legacy_old171,Def_A_repeat_concordant_isolate,0,0.0,,,,
+legacy_old171,Def_C_single_isolate_exploratory,2,0.0,0.0,44.5,44.25-44.75,
+legacy_old171,Def_B_repeat_plus_CSF_inflammation,not_estimable,,,,,CSF inflammatory indices available for only ~57-66% of cohort; no validated threshold rule applied; Def B not estimable

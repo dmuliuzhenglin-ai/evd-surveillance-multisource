@@ -1,0 +1,4 @@
+source,cohort_definition,cohort_n,ever_cultured_n,ever_cultured_pct,ever_cultured_wilson95,csf_specimens_n,positive_specimens_n,positive_patients_n,positive_pct,positive_wilson95,true_infection_n,contamination_n,true_infection_per_100_cultured,true_infection_per_100_specimens
+MIMIC-IV 3.1,cohort_all_pe_or_icd,354,247,69.77,"(0.648,0.7432)",709,67.0,34,9.6,"(0.0695,0.1312)",12,22.0,4.86,1.69
+MIMIC-IV 3.1,cohort_pe_timestamped,150,111,74.0,"(0.6644,0.8036)",344,32.0,14,9.33,"(0.0564,0.1506)",5,9.0,4.5,1.45
+eICU-CRD 2.0,eicu_all,150,2,1.33,"(0.0037,0.0473)",8,,0,0.0,"(0.0,0.025)",0,,,

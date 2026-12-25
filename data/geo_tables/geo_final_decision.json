@@ -1,0 +1,137 @@
+{
+  "audit_date": "2026-12-25",
+  "root": "local raw GEO working directory (not redistributed)",
+  "adopted_datasets": [],
+  "abandoned_datasets": [
+    {
+      "accession": "GSE36791",
+      "decision": "abandon",
+      "reason": "Blood compartment and non-infectious SAH context; cannot serve as EVD/device-associated ventriculitis comparator. Retained only as restricted peripheral-blood SAH systemic-inflammation background.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36791",
+      "role": "distant_background_only"
+    },
+    {
+      "accession": "GSE163195",
+      "decision": "abandon",
+      "reason": "No non-infected CSF control, pediatric population, community BM; cannot support infection-control comparison",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163195"
+    },
+    {
+      "accession": "GSE163194",
+      "decision": "abandon",
+      "reason": "No control contrast, pediatric, unrelated etiology and setting to EVD-associated infection",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163194"
+    },
+    {
+      "accession": "GSE163196",
+      "decision": "abandon",
+      "reason": "Blood leukocytes, pediatric, community BM; no CSF or device-associated infection group",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163196"
+    },
+    {
+      "accession": "GSE163219",
+      "decision": "abandon",
+      "reason": "SuperSeries composition inherits subseries limitations; no eligible CSF infection-control contrast",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163219"
+    },
+    {
+      "accession": "EGAD00001004488 / EGAS00001003355 (PMID 40633592)",
+      "decision": "abandon",
+      "reason": "Controlled-access raw BAMs with no public processed matrix; no non-infected control; community PM, not device-associated. Listed as author/future action only",
+      "url": "https://www.ega-archive.org/datasets/EGAD00001004488"
+    },
+    {
+      "accession": "GSE133378",
+      "decision": "abandon",
+      "reason": "Blood compartment, pediatric population, viral/bacterial meningitis contrast; not an EVD/CSF comparator",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133378"
+    },
+    {
+      "accession": "GSE40586",
+      "decision": "abandon",
+      "reason": "Whole-blood array, no CSF, no device-associated/neurosurgical infection; not eligible for CSF/EVD module",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40586"
+    },
+    {
+      "accession": "GSE285118",
+      "decision": "abandon",
+      "reason": "Underpowered TBM cohort, no CSF control, non-bacterial etiology; no eligible contrast",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285118"
+    },
+    {
+      "accession": "GSE163005",
+      "decision": "abandon",
+      "reason": "Unrelated neuroinflammatory/autoimmune/viral etiologies; no EVD/device-associated infection comparator",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163005"
+    }
+  ],
+  "analysis_level": "none",
+  "main_figure_allowed": true,
+  "main_figure_note": "Only the restricted immune-context figure (Figure_GSE36791_systemic_immune_context.png/pdf) may be considered for the main manuscript. The main figure shows v2.2 reproducible Python marker mean-z horizontal bars only; the legacy R ssGSEA diamond overlay and its legend are excluded, and legacy-vs-Python agreement remains in GSE36791_DEG_concordance.csv. Its caption must state that it is peripheral-blood SAH systemic-inflammation context and is not CSF, EVD, ventriculitis/meningitis, or diagnostic validation. The volcano figure is a supplementary candidate only.",
+  "claims_allowed": [
+    "A public GEO/EGA transcriptomic record for EVD/device-associated ventriculitis or post-neurosurgical CNS infection was not located in this 2026-12-25 audit.",
+    "Available public host-response transcriptome cohorts concern community-acquired bacterial/viral meningitis, SAH peripheral blood, tuberculous meningitis, or Neuro-COVID; they differ in compartment, age, etiology and design and are not comparators for EVD-associated infection.",
+    "No differential-expression, pathway-enrichment, immune-composition or diagnostic-performance result was computed from any external transcriptome in this v2.2 work.",
+    "GSE36791 is retained only as a peripheral-blood SAH systemic-inflammation background; its marker-score differences describe blood composition/systemic inflammation associated with SAH and are not causal mechanisms or CNS infection signals."
+  ],
+  "claims_forbidden": [
+    "Do not claim EVD infection validation or external validation of any clinical model using GEO/EGA data.",
+    "Do not report AUC/ROC, sensitivity/specificity, PPV/NPV or other diagnostic performance derived from external transcriptomes.",
+    "Do not report DE genes, p-values, pathway enrichment scores or immune-composition proportions attributed to external datasets.",
+    "Do not describe the 1,238-patient Jinhua cohort as confirmed aneurysmal SAH; it is an adult I60 non-traumatic spontaneous SAH neurosurgery cohort.",
+    "Do not equate culture positivity with ventriculitis/meningitis diagnosis.",
+    "Do not pool infection rates across MIMIC/eICU/Jinhua, perform meta-analysis, causal modeling or diagnostic-model benchmarking.",
+    "Do not infer CNS infection, EVD/ventriculitis or meningitis status from the GSE36791 blood SAH contrast.",
+    "Do not treat GSE36791 blood marker scores as CSF biomarkers, EVD biomarkers, or a diagnostic signature."
+  ],
+  "searches_performed": [
+    "GEO DataSets term: ventriculitis / ventriculostomy / external ventricular drain",
+    "Web/PubMed: post-neurosurgical or healthcare-associated ventriculitis/meningitis transcriptome",
+    "Web/PubMed: adult bacterial meningitis CSF transcriptome with non-infected controls",
+    "Lead series inspected: GSE36791, GSE163195, GSE163194, GSE163196, GSE163219, GSE133378, GSE40586, GSE285118, GSE163005; PMID 40633592 EGA record EGAD00001004488 / EGAS00001003355"
+  ],
+  "reproducibility_assets": [
+    "geo/GEO_FEASIBILITY.md",
+    "geo/tables/geo_dataset_audit.csv",
+    "geo/tables/geo_final_decision.json",
+    "geo/scripts/build_geo_audit.py",
+    "geo/GSE36791_BACKGROUND_MODULE.md",
+    "geo/tables/gse36791_provenance.json",
+    "geo/scripts/02_recheck_GSE36791_v22.py",
+    "geo/scripts/build_gse36791_provenance.py"
+  ],
+  "download_policy_followed": "No SRA/FASTQ/raw large file was downloaded; controlled-access EGA dataset was recorded as blocked without requesting credentials or payment.",
+  "blocked_or_future_actions": [
+    "If an EGA institutional DAC application is later pursued, it requires an institutional account, ethics/PI approval and a data-access agreement; it is not part of v2.2.",
+    "If a future public CSF processed matrix with non-infected neurosurgical controls appears, re-run this audit before any descriptive or differential analysis."
+  ],
+  "distant_background_datasets": [
+    "GSE36791"
+  ],
+  "background_analysis_level": "existing_exploratory_peripheral_blood_SAH",
+  "analysis_level_note": "Infection/EVD validation analysis level is none. The GSE36791 peripheral-blood SAH background module is descriptive/systemic-inflammation context only and is not an infection or diagnostic comparison.",
+  "supplementary_assets": [
+    "geo/tables/GSE36791_python_DEG.csv",
+    "geo/tables/GSE36791_DEG_concordance.csv",
+    "geo/tables/GSE36791_python_immune_score.csv",
+    "geo/tables/old_artifact_audit.csv",
+    "geo/figures/Figure_GSE36791_volcano.png",
+    "geo/figures/Figure_GSE36791_volcano.pdf",
+    "geo/figures/Figure_GSE36791_systemic_immune_context.png",
+    "geo/figures/Figure_GSE36791_systemic_immune_context.pdf"
+  ],
+  "provenance": {
+    "file": "geo/tables/gse36791_provenance.json",
+    "rerun_performed": true,
+    "rerun_exit_code": 0,
+    "rerun_script": "geo/scripts/02_recheck_GSE36791_v22.py",
+    "log": "geo/logs/02_recheck_v22.log",
+    "legacy_not_rerun": [
+      "limma eBayes shrinkage",
+      "GSVA/ssGSEA",
+      "fgsea Hallmark",
+      "WGCNA"
+    ],
+    "figure_policy": "Main immune figure plots Python mean-z bars only; legacy ssGSEA overlay/legend removed; no legacy method is shown in the main figure."
+  }
+}

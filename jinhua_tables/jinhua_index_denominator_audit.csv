@@ -1,0 +1,4 @@
+cohort,unit,cohort_n,csf_specimens_key1,csf_specimens_key2,positive_specimens,positive_patients,isolate_rows,unique_organisms,ast_csf_rows,ast_csf_patients,systemic_rx,systemic_patients,it_rx,it_patients,lab_glucose_pct
+adult_I60_neurosurg,patient_index_hadm,1238,702,701,24,12,25,13,373,12,3300,714,88,42,58.0
+EVD_verified_T1or2,patient_index_hadm,146,110,110,1,1,1,1,7,1,531,113,12,5,65.8
+legacy_old171,patient_index_hadm,171,211,211,2,2,3,3,41,2,541,125,4,3,64.3

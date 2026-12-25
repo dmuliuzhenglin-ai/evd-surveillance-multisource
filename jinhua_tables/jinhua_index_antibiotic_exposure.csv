@@ -1,0 +1,13 @@
+cohort,unit,exposure_class,prescriptions,patients,routes_included
+adult_I60_neurosurg,patient_index_hadm,systemic,3300,714,"IV,NG,PO"
+adult_I60_neurosurg,patient_index_hadm,intrathecal,88,42,IT_intrathecal
+adult_I60_neurosurg,patient_index_hadm,topical_non_systemic,2,2,eye_topical
+adult_I60_neurosurg,patient_index_hadm,unspecified_other,821,442,"SC,other"
+EVD_verified_T1or2,patient_index_hadm,systemic,531,113,"IV,PO"
+EVD_verified_T1or2,patient_index_hadm,intrathecal,12,5,IT_intrathecal
+EVD_verified_T1or2,patient_index_hadm,topical_non_systemic,0,0,
+EVD_verified_T1or2,patient_index_hadm,unspecified_other,136,66,other
+legacy_old171,patient_index_hadm,systemic,541,125,"IV,NG,PO"
+legacy_old171,patient_index_hadm,intrathecal,4,3,IT_intrathecal
+legacy_old171,patient_index_hadm,topical_non_systemic,0,0,
+legacy_old171,patient_index_hadm,unspecified_other,119,68,"SC,other"

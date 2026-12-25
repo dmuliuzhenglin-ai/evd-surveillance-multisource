@@ -1,0 +1,5 @@
+cohort,generic,route,prescriptions,patients
+adult_I60_neurosurg,AMIKACIN,IT_intrathecal,85,42
+adult_I60_neurosurg,VANCOMYCIN,IT_intrathecal,3,1
+EVD_verified_T1or2,AMIKACIN,IT_intrathecal,12,5
+legacy_old171,AMIKACIN,IT_intrathecal,4,3

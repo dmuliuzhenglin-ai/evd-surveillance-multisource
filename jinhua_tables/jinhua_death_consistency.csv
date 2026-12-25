@@ -1,0 +1,5 @@
+cohort,n,fp_die,mr_disease_outcome_die,mr_expire_flag_yes,fp_vs_mr_die_agreement,fp_vs_expire_agreement,disagree_fp_die_mr_alive,disagree_fp_alive_mr_die
+all,20530,663,679,1496,0.999,0.959,2,18
+adult_I60_neurosurg,1274,79,81,86,0.998,0.995,0,2
+EVD_verified_T1or2,146,15,15,15,1.0,1.0,0,0
+legacy_old171,171,28,28,29,1.0,0.994,0,0

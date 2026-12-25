@@ -1,0 +1,332 @@
+{
+  "checks": [
+    {
+      "name": "abstract_found",
+      "passed": true,
+      "detail": 306
+    },
+    {
+      "name": "abstract_le_350",
+      "passed": true,
+      "detail": 306
+    },
+    {
+      "name": "abstract_four_parts",
+      "passed": true,
+      "detail": {
+        "Background": true,
+        "Methods": true,
+        "Results": true,
+        "Conclusions": true
+      }
+    },
+    {
+      "name": "abstract_no_citation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keywords_six_ordered",
+      "passed": true,
+      "detail": [
+        "external ventricular drain",
+        "cerebrospinal fluid culture",
+        "infection surveillance",
+        "diagnostic coding",
+        "subarachnoid hemorrhage",
+        "antimicrobial resistance"
+      ]
+    },
+    {
+      "name": "no_ventriculitis_keyword",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "main_4_figures",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "figure_media_hash_equal",
+      "passed": true,
+      "detail": {
+        "v24": [
+          [
+            "word/media/image1.png",
+            "f7fea00c59b9dec2209f961db8f7957f6539bb88a1cfc808613befd774012cc3"
+          ],
+          [
+            "word/media/image2.png",
+            "e2bef7e1709ca97edb31e2cec39895f12129ffbdb30744af11b3df138baa2355"
+          ],
+          [
+            "word/media/image3.png",
+            "b1efd923df56bc109fab6fc15e3e18acaa0c9a3a1fe6949bc318348a76337a7d"
+          ],
+          [
+            "word/media/image4.png",
+            "e4685cd3a2813952c174d5c278e024e68afc860c9df5409786e50e05fb2db76f"
+          ]
+        ],
+        "v25": [
+          [
+            "word/media/image1.png",
+            "f7fea00c59b9dec2209f961db8f7957f6539bb88a1cfc808613befd774012cc3"
+          ],
+          [
+            "word/media/image2.png",
+            "e2bef7e1709ca97edb31e2cec39895f12129ffbdb30744af11b3df138baa2355"
+          ],
+          [
+            "word/media/image3.png",
+            "b1efd923df56bc109fab6fc15e3e18acaa0c9a3a1fe6949bc318348a76337a7d"
+          ],
+          [
+            "word/media/image4.png",
+            "e4685cd3a2813952c174d5c278e024e68afc860c9df5409786e50e05fb2db76f"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "references_46_entries_equal",
+      "passed": true,
+      "detail": {
+        "n24": 46,
+        "n25": 46,
+        "entry_diffs": []
+      }
+    },
+    {
+      "name": "reference_46_pmids",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "citation_sequence_equal",
+      "passed": true,
+      "detail": {
+        "v24_n": 11,
+        "v25_n": 11,
+        "diffs": []
+      }
+    },
+    {
+      "name": "author_fact_lines_equal",
+      "passed": true,
+      "detail": {
+        "diff_idx": []
+      }
+    },
+    {
+      "name": "author_token:Zhenglin Liu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "author_token:Wuhao Zhang",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "author_token:Jian Yin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "author_token:0009-0009-1964-8337",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "author_token:0009-0003-9828-2244",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "author_token:liuzl02@dmu.edu.cn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "author_token:zhangwh05@dmu.edu.cn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "author_token:jyin@dmu.edu.cn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_jy_orcid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "abbreviations_equal",
+      "passed": true,
+      "detail": {
+        "v24": [
+          "aSAH, aneurysmal subarachnoid hemorrhage",
+          "AST, antimicrobial susceptibility testing",
+          "CSF, cerebrospinal fluid",
+          "EVD, external ventricular drain",
+          "ICD, International Classification of Diseases",
+          "IQR, interquartile range",
+          "LOS, length of stay",
+          "NPV, negative predictive value",
+          "PPV, positive predictive value",
+          "RECORD, RECord Extraction from Observational Data",
+          "STROBE, Strengthening the Reporting of Observational Studies in Epidemiology",
+          "VRI, ventriculostomy-related infection"
+        ],
+        "v25": [
+          "aSAH, aneurysmal subarachnoid hemorrhage",
+          "AST, antimicrobial susceptibility testing",
+          "CSF, cerebrospinal fluid",
+          "EVD, external ventricular drain",
+          "ICD, International Classification of Diseases",
+          "IQR, interquartile range",
+          "LOS, length of stay",
+          "NPV, negative predictive value",
+          "PPV, positive predictive value",
+          "RECORD, RECord Extraction from Observational Data",
+          "STROBE, Strengthening the Reporting of Observational Studies in Epidemiology",
+          "VRI, ventriculostomy-related infection"
+        ]
+      }
+    },
+    {
+      "name": "declaration_base_headings_retained",
+      "passed": true,
+      "detail": {
+        "v24": [
+          "Ethics approval and consent to participate",
+          "Consent for publication",
+          "Availability of data and materials",
+          "Competing interests",
+          "Funding",
+          "Authors' contributions",
+          "Acknowledgements"
+        ],
+        "v25": [
+          "Ethics approval and consent to participate",
+          "Consent for publication",
+          "Availability of data and materials",
+          "Competing interests",
+          "Funding",
+          "Authors' contributions",
+          "Use of AI-assisted tools",
+          "Acknowledgements"
+        ]
+      }
+    },
+    {
+      "name": "declaration_ai_heading_added",
+      "passed": true,
+      "detail": [
+        "Ethics approval and consent to participate",
+        "Consent for publication",
+        "Availability of data and materials",
+        "Competing interests",
+        "Funding",
+        "Authors' contributions",
+        "Use of AI-assisted tools",
+        "Acknowledgements"
+      ]
+    },
+    {
+      "name": "main_table_matrices_equal",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "supplement_label_only_changes",
+      "passed": true,
+      "detail": {
+        "issues": [],
+        "label_only_cell_diffs": 129
+      }
+    },
+    {
+      "name": "supplement_0_figures",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "locked_strings_present",
+      "passed": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "name": "guardrail_wording",
+      "passed": true,
+      "detail": {
+        "unknown_not_negative": true,
+        "culture_not_clinical": true,
+        "ever_cultured_only": true,
+        "not_external_validation": true,
+        "no_pooled": true,
+        "agreement_not_diagnostic": true
+      }
+    },
+    {
+      "name": "no_main_geo",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_legacy_169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_auc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "funding_statement_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_funding_ethics_number_blocker",
+      "passed": true,
+      "detail": {
+        "hits": []
+      }
+    },
+    {
+      "name": "ethics_draft_present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cover_targets_aric",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cover_new_title",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cover_no_payment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cover_author_block_equal",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "diff": {},
+  "all_passed": true
+}

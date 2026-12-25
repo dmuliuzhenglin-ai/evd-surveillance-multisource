@@ -1,0 +1,4 @@
+outcome,n_positive,n_cultured_negative,median_positive,median_cultured_negative,median_difference_pos_minus_neg,mw_U,mw_p_two_sided,rank_biserial,cliffs_delta,bootstrap_median_diff_95pct_ci,bootstrap_seed,bootstrap_n,interpretation,deaths_positive,deaths_cultured_negative,fisher_exact_OR,fisher_exact_p
+hospital_los_days,14,97,28.92,22.67,6.25,903.0,0.0471,0.33,0.33,"(-0.73, 16.05)",20261224.0,10000.0,exploratory association; not a causal effect,,,,
+icu_los_days,14,97,23.73,18.91,4.82,907.0,0.0433,0.336,0.336,"(-2.46, 16.17)",20261224.0,10000.0,exploratory association; not a causal effect,,,,
+death_hospital_expire,14,97,,,,,,,,,,,"descriptive only; small positive group (n=14), no causal claim",3.0,21.0,0.987,1.0
